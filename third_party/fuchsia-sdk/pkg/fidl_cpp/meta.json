@@ -17,6 +17,7 @@
     "pkg/fidl_cpp/include/lib/fidl/cpp/event_sender.h",
     "pkg/fidl_cpp/include/lib/fidl/cpp/interface_ptr.h",
     "pkg/fidl_cpp/include/lib/fidl/cpp/interface_ptr_set.h",
+    "pkg/fidl_cpp/include/lib/fidl/cpp/internal/bitset.h",
     "pkg/fidl_cpp/include/lib/fidl/cpp/internal/header.h",
     "pkg/fidl_cpp/include/lib/fidl/cpp/internal/implementation.h",
     "pkg/fidl_cpp/include/lib/fidl/cpp/internal/message_handler.h",
