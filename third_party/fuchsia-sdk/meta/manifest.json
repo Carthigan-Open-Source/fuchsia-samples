@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20200720.3.1",
+  "id": "0.20200721.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -669,10 +669,6 @@
       "type": "host_tool"
     },
     {
-      "meta": "tools/arm64/dev_finder-meta.json",
-      "type": "host_tool"
-    },
-    {
       "meta": "tools/arm64/device-finder-meta.json",
       "type": "host_tool"
     },
@@ -730,10 +726,6 @@
     },
     {
       "meta": "tools/dart_kernel_compiler-meta.json",
-      "type": "host_tool"
-    },
-    {
-      "meta": "tools/dev_finder-meta.json",
       "type": "host_tool"
     },
     {
@@ -798,10 +790,6 @@
     },
     {
       "meta": "tools/x64/cmc-meta.json",
-      "type": "host_tool"
-    },
-    {
-      "meta": "tools/x64/dev_finder-meta.json",
       "type": "host_tool"
     },
     {
