@@ -14,6 +14,7 @@
     "pkg/fidl_base/include/lib/fidl/cpp/message_part.h",
     "pkg/fidl_base/include/lib/fidl/internal.h",
     "pkg/fidl_base/include/lib/fidl/internal_callable_traits.h",
+    "pkg/fidl_base/include/lib/fidl/trace.h",
     "pkg/fidl_base/include/lib/fidl/visitor.h",
     "pkg/fidl_base/include/lib/fidl/walker.h"
   ],

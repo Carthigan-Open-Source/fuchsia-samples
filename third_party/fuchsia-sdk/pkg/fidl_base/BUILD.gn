@@ -21,6 +21,7 @@ fuchsia_sdk_pkg("fidl_base") {
     "include/lib/fidl/cpp/message_part.h",
     "include/lib/fidl/internal.h",
     "include/lib/fidl/internal_callable_traits.h",
+    "include/lib/fidl/trace.h",
     "include/lib/fidl/txn_header.h",
     "include/lib/fidl/visitor.h",
     "include/lib/fidl/walker.h",
