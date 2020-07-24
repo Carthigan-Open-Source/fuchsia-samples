@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20200723.1.1",
+  "id": "0.20200723.5.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -358,6 +358,10 @@
     },
     {
       "meta": "fidl/fuchsia.posix.socket/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.posix/meta.json",
       "type": "fidl_library"
     },
     {

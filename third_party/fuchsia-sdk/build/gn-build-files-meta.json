@@ -71,6 +71,7 @@
     "fidl/fuchsia.net/BUILD.gn",
     "fidl/fuchsia.netstack/BUILD.gn",
     "fidl/fuchsia.posix.socket/BUILD.gn",
+    "fidl/fuchsia.posix/BUILD.gn",
     "fidl/fuchsia.process/BUILD.gn",
     "fidl/fuchsia.recovery.ui/BUILD.gn",
     "fidl/fuchsia.recovery/BUILD.gn",
