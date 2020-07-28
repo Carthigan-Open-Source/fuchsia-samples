@@ -24,6 +24,7 @@ fuchsia_sdk_pkg("modular_testing_cpp") {
     "../../fidl/fuchsia.modular.testing",
     "../async-loop-cpp",
     "../async-loop-default",
+    "../fit",
     "../modular_cpp",
     "../sys_cpp",
   ]

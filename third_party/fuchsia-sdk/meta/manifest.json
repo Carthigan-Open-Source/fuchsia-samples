@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20200727.4.1",
+  "id": "0.20200728.2.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -229,6 +229,10 @@
       "type": "fidl_library"
     },
     {
+      "meta": "fidl/fuchsia.input.report/meta.json",
+      "type": "fidl_library"
+    },
+    {
       "meta": "fidl/fuchsia.input/meta.json",
       "type": "fidl_library"
     },
@@ -349,6 +353,10 @@
       "type": "fidl_library"
     },
     {
+      "meta": "fidl/fuchsia.net.routes/meta.json",
+      "type": "fidl_library"
+    },
+    {
       "meta": "fidl/fuchsia.net/meta.json",
       "type": "fidl_library"
     },
@@ -438,6 +446,10 @@
     },
     {
       "meta": "fidl/fuchsia.ui.lifecycle/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.ui.pointerinjector/meta.json",
       "type": "fidl_library"
     },
     {

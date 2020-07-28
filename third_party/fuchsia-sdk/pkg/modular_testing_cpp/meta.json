@@ -3,6 +3,7 @@
   "deps": [
     "async-loop-cpp",
     "async-loop-default",
+    "fit",
     "modular_cpp",
     "sys_cpp"
   ],

@@ -12,10 +12,14 @@ fidl_library("fuchsia.modular.session") {
   namespace = "fuchsia.modular"
   public_deps = [
     "../fuchsia.io",
+    "../fuchsia.mem",
     "../fuchsia.sys",
     "../fuchsia.ui.policy",
   ]
-  sources = [ "modular_config.fidl" ]
+  sources = [
+    "launcher.fidl",
+    "modular_config.fidl",
+  ]
 }
 
 group("all") {
