@@ -15,6 +15,7 @@
     "fidl/fuchsia.media/audio_consumer.fidl",
     "fidl/fuchsia.media/audio_core.fidl",
     "fidl/fuchsia.media/audio_device_enumerator.fidl",
+    "fidl/fuchsia.media/audio_errors.fidl",
     "fidl/fuchsia.media/audio_renderer.fidl",
     "fidl/fuchsia.media/metadata.fidl",
     "fidl/fuchsia.media/profile_provider.fidl",
