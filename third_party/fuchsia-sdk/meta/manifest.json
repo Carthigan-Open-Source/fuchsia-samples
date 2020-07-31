@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20200730.2.1",
+  "id": "0.20200731.2.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -685,6 +685,10 @@
       "type": "host_tool"
     },
     {
+      "meta": "tools/arm64/cmc-meta.json",
+      "type": "host_tool"
+    },
+    {
       "meta": "tools/arm64/device-finder-meta.json",
       "type": "host_tool"
     },
@@ -722,6 +726,10 @@
     },
     {
       "meta": "tools/arm64/pm-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/arm64/symbol-index-meta.json",
       "type": "host_tool"
     },
     {
@@ -797,6 +805,10 @@
       "type": "host_tool"
     },
     {
+      "meta": "tools/symbol-index-meta.json",
+      "type": "host_tool"
+    },
+    {
       "meta": "tools/symbolize-meta.json",
       "type": "host_tool"
     },
@@ -850,6 +862,10 @@
     },
     {
       "meta": "tools/x64/pm-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/symbol-index-meta.json",
       "type": "host_tool"
     },
     {
