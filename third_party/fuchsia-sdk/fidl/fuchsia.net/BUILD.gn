@@ -12,7 +12,6 @@ fidl_library("fuchsia.net") {
   namespace = "fuchsia"
   public_deps = []
   sources = [
-    "connectivity.fidl",
     "namelookup.fidl",
     "net.fidl",
     "socket.fidl",
