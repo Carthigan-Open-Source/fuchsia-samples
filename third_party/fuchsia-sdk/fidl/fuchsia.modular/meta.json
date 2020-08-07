@@ -31,7 +31,6 @@
     "fidl/fuchsia.modular/story_shell.fidl",
     "fidl/fuchsia.modular/story_shell_factory.fidl",
     "fidl/fuchsia.modular/story_state.fidl",
-    "fidl/fuchsia.modular/story_visibility_state.fidl",
     "fidl/fuchsia.modular/surface.fidl"
   ],
   "type": "fidl_library"
