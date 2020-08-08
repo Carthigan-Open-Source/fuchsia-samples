@@ -16,7 +16,6 @@
     "fidl/fuchsia.modular/intent.fidl",
     "fidl/fuchsia.modular/lifecycle.fidl",
     "fidl/fuchsia.modular/module_context.fidl",
-    "fidl/fuchsia.modular/module_controller.fidl",
     "fidl/fuchsia.modular/module_data.fidl",
     "fidl/fuchsia.modular/module_manifest.fidl",
     "fidl/fuchsia.modular/module_state.fidl",
