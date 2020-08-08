@@ -10,7 +10,7 @@ import("../../build/fuchsia_sdk_pkg.gni")
 fuchsia_sdk_pkg("fidl_base") {
   sources = [
     "builder.cc",
-    "decoding.cc",
+    "decoding_and_validating.cc",
     "encoding.cc",
     "formatting.cc",
     "include/lib/fidl/coding.h",
@@ -31,7 +31,6 @@ fuchsia_sdk_pkg("fidl_base") {
     "message_builder.cc",
     "txn_header.c",
     "validate_string.cc",
-    "validating.cc",
     "walker.cc",
   ]
   include_dirs = [ "include" ]

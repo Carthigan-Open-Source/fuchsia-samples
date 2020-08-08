@@ -23,7 +23,7 @@
   "root": "pkg/fidl_base",
   "sources": [
     "pkg/fidl_base/builder.cc",
-    "pkg/fidl_base/decoding.cc",
+    "pkg/fidl_base/decoding_and_validating.cc",
     "pkg/fidl_base/encoding.cc",
     "pkg/fidl_base/formatting.cc",
     "pkg/fidl_base/internal.c",
@@ -32,7 +32,6 @@
     "pkg/fidl_base/message_builder.cc",
     "pkg/fidl_base/txn_header.c",
     "pkg/fidl_base/validate_string.cc",
-    "pkg/fidl_base/validating.cc",
     "pkg/fidl_base/walker.cc"
   ],
   "type": "cc_source_library"
