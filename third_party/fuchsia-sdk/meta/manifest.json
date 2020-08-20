@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20200819.3.1",
+  "id": "0.20200820.2.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -217,6 +217,10 @@
       "type": "fidl_library"
     },
     {
+      "meta": "fidl/fuchsia.hardware.network/meta.json",
+      "type": "fidl_library"
+    },
+    {
       "meta": "fidl/fuchsia.hardware.power.statecontrol/meta.json",
       "type": "fidl_library"
     },
@@ -342,6 +346,10 @@
     },
     {
       "meta": "fidl/fuchsia.net.http/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.net.interfaces/meta.json",
       "type": "fidl_library"
     },
     {

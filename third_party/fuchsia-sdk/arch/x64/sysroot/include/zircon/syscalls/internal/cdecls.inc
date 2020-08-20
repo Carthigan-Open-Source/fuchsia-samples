@@ -589,7 +589,7 @@ _ZX_SYSCALL_DECL(pci_get_nth_device, zx_status_t, /* no attributes */, 4,
 _ZX_SYSCALL_DECL(pci_enable_bus_master, zx_status_t, /* no attributes */, 2,
     (handle, enable), (
     _ZX_SYSCALL_ANNO(use_handle("Fuchsia")) zx_handle_t handle,
-    bool enable))
+    uint32_t enable))
 
 _ZX_SYSCALL_DECL(pci_reset_device, zx_status_t, /* no attributes */, 1,
     (handle), (
@@ -618,7 +618,7 @@ _ZX_SYSCALL_DECL(pci_cfg_pio_rw, zx_status_t, /* no attributes */, 8,
     uint8_t offset,
     uint32_t* val,
     size_t width,
-    bool write))
+    uint32_t write))
 
 _ZX_SYSCALL_DECL(pci_get_bar, zx_status_t, /* no attributes */, 4,
     (handle, bar_num, out_bar, out_handle), (
@@ -654,10 +654,10 @@ _ZX_SYSCALL_DECL(pci_init, zx_status_t, /* no attributes */, 3,
 _ZX_SYSCALL_DECL(pci_add_subtract_io_range, zx_status_t, /* no attributes */, 5,
     (handle, mmio, base, len, add), (
     _ZX_SYSCALL_ANNO(use_handle("Fuchsia")) zx_handle_t handle,
-    bool mmio,
+    uint32_t mmio,
     uint64_t base,
     uint64_t len,
-    bool add))
+    uint32_t add))
 
 _ZX_SYSCALL_DECL(pmt_unpin, zx_status_t, /* no attributes */, 1,
     (handle), (
