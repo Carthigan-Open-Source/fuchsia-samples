@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20200820.3.2",
+  "id": "0.20200821.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -705,6 +705,10 @@
       "type": "host_tool"
     },
     {
+      "meta": "tools/arm64/ffx-meta.json",
+      "type": "host_tool"
+    },
+    {
       "meta": "tools/arm64/fidl-format-meta.json",
       "type": "host_tool"
     },
@@ -834,6 +838,10 @@
     },
     {
       "meta": "tools/x64/far-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/ffx-meta.json",
       "type": "host_tool"
     },
     {
