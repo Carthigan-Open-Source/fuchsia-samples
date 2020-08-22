@@ -2,7 +2,8 @@
   "deps": [
     "fuchsia.io",
     "fuchsia.net",
-    "fuchsia.posix"
+    "fuchsia.posix",
+    "zx"
   ],
   "name": "fuchsia.posix.socket",
   "root": "fidl/fuchsia.posix.socket",

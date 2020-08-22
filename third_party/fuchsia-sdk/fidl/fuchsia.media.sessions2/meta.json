@@ -2,7 +2,8 @@
   "deps": [
     "fuchsia.media",
     "fuchsia.media.audio",
-    "fuchsia.url"
+    "fuchsia.url",
+    "zx"
   ],
   "name": "fuchsia.media.sessions2",
   "root": "fidl/fuchsia.media.sessions2",

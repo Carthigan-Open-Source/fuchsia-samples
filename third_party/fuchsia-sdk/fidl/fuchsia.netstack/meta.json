@@ -3,7 +3,8 @@
     "fuchsia.hardware.ethernet",
     "fuchsia.net",
     "fuchsia.net.dhcp",
-    "fuchsia.posix.socket"
+    "fuchsia.posix.socket",
+    "zx"
   ],
   "name": "fuchsia.netstack",
   "root": "fidl/fuchsia.netstack",

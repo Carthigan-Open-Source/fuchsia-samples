@@ -14,6 +14,7 @@ fidl_library("fuchsia.media.sessions2") {
     "../fuchsia.media",
     "../fuchsia.media.audio",
     "../fuchsia.url",
+    "../zx",
   ]
   sources = [
     "discovery.fidl",

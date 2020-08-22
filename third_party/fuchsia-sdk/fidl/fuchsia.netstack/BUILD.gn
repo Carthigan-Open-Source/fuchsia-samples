@@ -15,6 +15,7 @@ fidl_library("fuchsia.netstack") {
     "../fuchsia.net",
     "../fuchsia.net.dhcp",
     "../fuchsia.posix.socket",
+    "../zx",
   ]
   sources = [ "netstack.fidl" ]
 }
