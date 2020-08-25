@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20200824.3.1",
+  "id": "0.20200825.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -725,10 +725,6 @@
       "type": "host_tool"
     },
     {
-      "meta": "tools/arm64/loglistener-meta.json",
-      "type": "host_tool"
-    },
-    {
       "meta": "tools/arm64/merkleroot-meta.json",
       "type": "host_tool"
     },
@@ -801,10 +797,6 @@
       "type": "host_tool"
     },
     {
-      "meta": "tools/loglistener-meta.json",
-      "type": "host_tool"
-    },
-    {
       "meta": "tools/merkleroot-meta.json",
       "type": "host_tool"
     },
@@ -862,10 +854,6 @@
     },
     {
       "meta": "tools/x64/fvm-meta.json",
-      "type": "host_tool"
-    },
-    {
-      "meta": "tools/x64/loglistener-meta.json",
       "type": "host_tool"
     },
     {
