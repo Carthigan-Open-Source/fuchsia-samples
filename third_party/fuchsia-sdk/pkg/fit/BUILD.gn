@@ -28,6 +28,7 @@ fuchsia_sdk_pkg("fit") {
     "include/lib/fit/scope.h",
     "include/lib/fit/sequencer.h",
     "include/lib/fit/single_threaded_executor.h",
+    "include/lib/fit/source_location.h",
     "include/lib/fit/storage_internal.h",
     "include/lib/fit/string_view.h",
     "include/lib/fit/thread_safety.h",
