@@ -12,7 +12,6 @@
     "fidl/fuchsia.sysmem/driver_connector.fidl",
     "fidl/fuchsia.sysmem/format_modifier.fidl",
     "fidl/fuchsia.sysmem/formats_deprecated.fidl",
-    "fidl/fuchsia.sysmem/heap.fidl",
     "fidl/fuchsia.sysmem/image_formats.fidl",
     "fidl/fuchsia.sysmem/image_formats_deprecated.fidl",
     "fidl/fuchsia.sysmem/secure_mem.fidl",
