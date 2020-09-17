@@ -3,6 +3,7 @@
     "fuchsia.images",
     "fuchsia.mem",
     "fuchsia.scenic.scheduling",
+    "fuchsia.sysmem",
     "fuchsia.ui.gfx",
     "fuchsia.ui.input",
     "fuchsia.ui.views",
