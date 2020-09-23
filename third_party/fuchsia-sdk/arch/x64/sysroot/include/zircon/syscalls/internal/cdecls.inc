@@ -91,6 +91,15 @@ _ZX_SYSCALL_DECL(channel_call, zx_status_t, /* no attributes */, 6,
     uint32_t* actual_bytes,
     uint32_t* actual_handles))
 
+_ZX_SYSCALL_DECL(channel_call_etc, zx_status_t, /* no attributes */, 6,
+    (handle, options, deadline, args, actual_bytes, actual_handles), (
+    _ZX_SYSCALL_ANNO(use_handle("Fuchsia")) zx_handle_t handle,
+    uint32_t options,
+    zx_time_t deadline,
+    zx_channel_call_etc_args_t* args,
+    uint32_t* actual_bytes,
+    uint32_t* actual_handles))
+
 _ZX_SYSCALL_DECL(clock_get, zx_status_t, /* no attributes */, 2,
     (clock_id, out), (
     zx_clock_t clock_id,
