@@ -10,10 +10,7 @@ import("../../build/fuchsia_sdk_pkg.gni")
 fuchsia_sdk_pkg("vulkan") {
   shared_libs = [ "vulkan" ]
 
-  deps = [
-    "../async-default",
-    "../fdio",
-  ]
+  deps = [ "../fdio" ]
   sources = []
   include_dirs = [ "include" ]
 }

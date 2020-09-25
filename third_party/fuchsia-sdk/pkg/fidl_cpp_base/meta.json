@@ -18,6 +18,7 @@
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/string.h",
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/traits.h",
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/transition.h",
+    "pkg/fidl_cpp_base/include/lib/fidl/cpp/types.h",
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/vector.h"
   ],
   "include_dir": "pkg/fidl_cpp_base/include",

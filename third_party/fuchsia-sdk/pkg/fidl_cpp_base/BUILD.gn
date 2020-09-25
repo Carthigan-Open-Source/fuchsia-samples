@@ -22,6 +22,7 @@ fuchsia_sdk_pkg("fidl_cpp_base") {
     "include/lib/fidl/cpp/string.h",
     "include/lib/fidl/cpp/traits.h",
     "include/lib/fidl/cpp/transition.h",
+    "include/lib/fidl/cpp/types.h",
     "include/lib/fidl/cpp/vector.h",
     "internal/logging.cc",
   ]
