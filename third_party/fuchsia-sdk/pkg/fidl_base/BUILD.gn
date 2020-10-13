@@ -13,6 +13,7 @@ fuchsia_sdk_pkg("fidl_base") {
     "decoding_and_validating.cc",
     "encoding.cc",
     "formatting.cc",
+    "handle_close_many.cc",
     "include/lib/fidl/coding.h",
     "include/lib/fidl/cpp/builder.h",
     "include/lib/fidl/cpp/message.h",

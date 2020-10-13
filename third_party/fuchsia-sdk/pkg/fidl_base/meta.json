@@ -26,6 +26,7 @@
     "pkg/fidl_base/decoding_and_validating.cc",
     "pkg/fidl_base/encoding.cc",
     "pkg/fidl_base/formatting.cc",
+    "pkg/fidl_base/handle_close_many.cc",
     "pkg/fidl_base/internal.c",
     "pkg/fidl_base/message.cc",
     "pkg/fidl_base/message_buffer.cc",
