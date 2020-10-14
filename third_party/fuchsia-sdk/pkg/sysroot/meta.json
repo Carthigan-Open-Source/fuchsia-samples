@@ -246,6 +246,7 @@
         "arch/arm64/sysroot/include/zircon/dlfcn.h",
         "arch/arm64/sysroot/include/zircon/sanitizer.h",
         "arch/arm64/sysroot/include/zircon/threads.h",
+        "arch/arm64/sysroot/include/zircon/utc.h",
         "arch/arm64/sysroot/include/zircon/syscalls/internal/cdecls.inc",
         "arch/arm64/sysroot/include/zircon/status.h",
         "arch/arm64/sysroot/include/zircon/exception.h"
@@ -506,6 +507,7 @@
         "arch/x64/sysroot/include/zircon/dlfcn.h",
         "arch/x64/sysroot/include/zircon/sanitizer.h",
         "arch/x64/sysroot/include/zircon/threads.h",
+        "arch/x64/sysroot/include/zircon/utc.h",
         "arch/x64/sysroot/include/zircon/syscalls/internal/cdecls.inc",
         "arch/x64/sysroot/include/zircon/status.h",
         "arch/x64/sysroot/include/zircon/exception.h"
