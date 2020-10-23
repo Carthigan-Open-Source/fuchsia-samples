@@ -5,11 +5,15 @@
     "arm64": {
       "debug_libs": [
         ".build-id/ab/f52f477d486c55.debug",
-        ".build-id/0b/34ae6e526eaa43.debug"
+        ".build-id/0b/34ae6e526eaa43.debug",
+        ".build-id/3d/3aa8baa5198027.debug",
+        ".build-id/fb/3af6e77ce83098.debug"
       ],
       "dist_dir": "arch/arm64/sysroot",
       "dist_libs": [
-        "arch/arm64/sysroot/dist/lib/ld.so.1"
+        "arch/arm64/sysroot/dist/lib/ld.so.1",
+        "arch/arm64/sysroot/dist/lib/asan/ld.so.1",
+        "arch/arm64/sysroot/dist/lib/asan-ubsan/ld.so.1"
       ],
       "headers": [
         "arch/arm64/sysroot/include/zircon/assert.h",
@@ -266,11 +270,15 @@
     "x64": {
       "debug_libs": [
         ".build-id/b9/8f838725bd893e.debug",
-        ".build-id/70/accba8eafdd9b3.debug"
+        ".build-id/70/accba8eafdd9b3.debug",
+        ".build-id/7b/0299b03c59426c.debug",
+        ".build-id/96/d9bf34f1928247.debug"
       ],
       "dist_dir": "arch/x64/sysroot",
       "dist_libs": [
-        "arch/x64/sysroot/dist/lib/ld.so.1"
+        "arch/x64/sysroot/dist/lib/ld.so.1",
+        "arch/x64/sysroot/dist/lib/asan/ld.so.1",
+        "arch/x64/sysroot/dist/lib/asan-ubsan/ld.so.1"
       ],
       "headers": [
         "arch/x64/sysroot/include/zircon/assert.h",
