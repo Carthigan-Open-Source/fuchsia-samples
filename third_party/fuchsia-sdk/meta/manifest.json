@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20201023.3.1",
+  "id": "0.20201024.2.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -563,10 +563,6 @@
     {
       "meta": "pkg/fdio/meta.json",
       "type": "cc_prebuilt_library"
-    },
-    {
-      "meta": "pkg/fidl-async/meta.json",
-      "type": "cc_source_library"
     },
     {
       "meta": "pkg/fidl/meta.json",

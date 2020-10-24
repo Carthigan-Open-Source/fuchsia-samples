@@ -1,7 +1,6 @@
 {
   "banjo_deps": [],
   "deps": [
-    "fidl-async",
     "fidl_base",
     "fit",
     "zx"

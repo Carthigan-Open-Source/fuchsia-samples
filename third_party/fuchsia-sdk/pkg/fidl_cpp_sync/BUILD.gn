@@ -20,7 +20,6 @@ fuchsia_sdk_pkg("fidl_cpp_sync") {
   include_dirs = [ "include" ]
   public_deps = [
     "../fidl",
-    "../fidl-async",
     "../fidl_cpp_base",
     "../fit",
     "../zx",

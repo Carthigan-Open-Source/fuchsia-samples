@@ -155,7 +155,6 @@ template("fuchsia_sdk_test_cc_source_targets") {
       "${fuchsia_sdk}/pkg/async-loop-cpp:all",
       "${fuchsia_sdk}/pkg/async-testing:all",
       "${fuchsia_sdk}/pkg/fidl:all",
-      "${fuchsia_sdk}/pkg/fidl-async:all",
       "${fuchsia_sdk}/pkg/fidl_base:all",
       "${fuchsia_sdk}/pkg/fidl_cpp:all",
       "${fuchsia_sdk}/pkg/fidl_cpp_base:all",

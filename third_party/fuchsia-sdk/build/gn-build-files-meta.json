@@ -122,7 +122,6 @@
     "pkg/async-testing/BUILD.gn",
     "pkg/async/BUILD.gn",
     "pkg/fdio/BUILD.gn",
-    "pkg/fidl-async/BUILD.gn",
     "pkg/fidl/BUILD.gn",
     "pkg/fidl_base/BUILD.gn",
     "pkg/fidl_cpp/BUILD.gn",
