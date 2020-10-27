@@ -12,6 +12,7 @@ fidl_library("fuchsia.web") {
   namespace = "fuchsia"
   public_deps = [
     "../fuchsia.io",
+    "../fuchsia.logger",
     "../fuchsia.media.sessions2",
     "../fuchsia.mem",
     "../fuchsia.net.http",

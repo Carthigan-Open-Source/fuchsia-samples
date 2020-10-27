@@ -1,6 +1,7 @@
 {
   "deps": [
     "fuchsia.io",
+    "fuchsia.logger",
     "fuchsia.media.sessions2",
     "fuchsia.mem",
     "fuchsia.net.http",
