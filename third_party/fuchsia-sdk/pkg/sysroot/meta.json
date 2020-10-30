@@ -18,6 +18,7 @@
       "headers": [
         "arch/arm64/sysroot/include/zircon/assert.h",
         "arch/arm64/sysroot/include/zircon/boot/bootfs.h",
+        "arch/arm64/sysroot/include/zircon/boot/crash-reason.h",
         "arch/arm64/sysroot/include/zircon/boot/driver-config.h",
         "arch/arm64/sysroot/include/zircon/boot/e820.h",
         "arch/arm64/sysroot/include/zircon/boot/image.h",
@@ -287,6 +288,7 @@
       "headers": [
         "arch/x64/sysroot/include/zircon/assert.h",
         "arch/x64/sysroot/include/zircon/boot/bootfs.h",
+        "arch/x64/sysroot/include/zircon/boot/crash-reason.h",
         "arch/x64/sysroot/include/zircon/boot/driver-config.h",
         "arch/x64/sysroot/include/zircon/boot/e820.h",
         "arch/x64/sysroot/include/zircon/boot/image.h",
