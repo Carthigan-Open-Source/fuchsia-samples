@@ -13,6 +13,8 @@ fidl_library("fuchsia.hardware.audio") {
   public_deps = [ "../zx" ]
   sources = [
     "audio.fidl",
+    "dai.fidl",
+    "dai_format.fidl",
     "ring_buffer.fidl",
     "stream.fidl",
   ]

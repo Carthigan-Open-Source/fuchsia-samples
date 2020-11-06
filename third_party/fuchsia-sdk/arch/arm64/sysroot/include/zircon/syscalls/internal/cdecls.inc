@@ -70,7 +70,7 @@ _ZX_SYSCALL_DECL(channel_write, zx_status_t, /* no attributes */, 6,
     uint32_t options,
     const void* bytes,
     uint32_t num_bytes,
-    _ZX_SYSCALL_ANNO(use_handle("Fuchsia")) const zx_handle_t* handles,
+    _ZX_SYSCALL_ANNO(release_handle("Fuchsia")) const zx_handle_t* handles,
     uint32_t num_handles))
 
 _ZX_SYSCALL_DECL(channel_write_etc, zx_status_t, /* no attributes */, 6,
@@ -713,7 +713,7 @@ _ZX_SYSCALL_DECL(process_start, zx_status_t, /* no attributes */, 6,
     _ZX_SYSCALL_ANNO(use_handle("Fuchsia")) zx_handle_t thread,
     zx_vaddr_t entry,
     zx_vaddr_t stack,
-    _ZX_SYSCALL_ANNO(use_handle("Fuchsia")) zx_handle_t arg1,
+    _ZX_SYSCALL_ANNO(release_handle("Fuchsia")) zx_handle_t arg1,
     uintptr_t arg2))
 
 _ZX_SYSCALL_DECL(process_read_memory, zx_status_t, /* no attributes */, 5,
