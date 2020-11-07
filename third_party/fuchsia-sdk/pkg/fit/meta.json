@@ -24,6 +24,7 @@
     "pkg/fit/include/lib/fit/storage_internal.h",
     "pkg/fit/include/lib/fit/source_location.h",
     "pkg/fit/include/lib/fit/string_view.h",
+    "pkg/fit/include/lib/fit/thread_checker.h",
     "pkg/fit/include/lib/fit/thread_safety.h",
     "pkg/fit/include/lib/fit/traits.h",
     "pkg/fit/include/lib/fit/utility_internal.h",

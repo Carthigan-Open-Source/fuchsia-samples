@@ -31,6 +31,7 @@ fuchsia_sdk_pkg("fit") {
     "include/lib/fit/source_location.h",
     "include/lib/fit/storage_internal.h",
     "include/lib/fit/string_view.h",
+    "include/lib/fit/thread_checker.h",
     "include/lib/fit/thread_safety.h",
     "include/lib/fit/traits.h",
     "include/lib/fit/utility_internal.h",
