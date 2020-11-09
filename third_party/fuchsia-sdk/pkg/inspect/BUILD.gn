@@ -34,8 +34,6 @@ fuchsia_sdk_pkg("inspect") {
   ]
   include_dirs = [ "include" ]
   public_deps = [
-    "../async",
-    "../async-default",
     "../fdio",
     "../fit",
     "../zx",

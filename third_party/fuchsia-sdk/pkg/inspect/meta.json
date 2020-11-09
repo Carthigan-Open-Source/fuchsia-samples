@@ -1,8 +1,6 @@
 {
   "banjo_deps": [],
   "deps": [
-    "async",
-    "async-default",
     "fdio",
     "fit",
     "zx"
