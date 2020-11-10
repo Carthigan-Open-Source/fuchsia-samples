@@ -16,6 +16,7 @@ fidl_library("fuchsia.weave") {
   ]
   sources = [
     "auth.fidl",
+    "bootstrap.fidl",
     "common.fidl",
     "weavestack.fidl",
   ]

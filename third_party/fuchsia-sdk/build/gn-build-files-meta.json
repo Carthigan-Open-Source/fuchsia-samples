@@ -62,6 +62,7 @@
     "fidl/fuchsia.mediacodec/BUILD.gn",
     "fidl/fuchsia.mem/BUILD.gn",
     "fidl/fuchsia.memorypressure/BUILD.gn",
+    "fidl/fuchsia.metrics/BUILD.gn",
     "fidl/fuchsia.migration/BUILD.gn",
     "fidl/fuchsia.modular.session/BUILD.gn",
     "fidl/fuchsia.modular.testing/BUILD.gn",

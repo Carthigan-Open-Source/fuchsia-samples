@@ -88,6 +88,7 @@ template("fuchsia_sdk_test_fidl_targets") {
       "${fuchsia_sdk}/fidl/fuchsia.mediacodec:all",
       "${fuchsia_sdk}/fidl/fuchsia.mem:all",
       "${fuchsia_sdk}/fidl/fuchsia.memorypressure:all",
+      "${fuchsia_sdk}/fidl/fuchsia.metrics:all",
       "${fuchsia_sdk}/fidl/fuchsia.migration:all",
       "${fuchsia_sdk}/fidl/fuchsia.modular:all",
       "${fuchsia_sdk}/fidl/fuchsia.modular.session:all",

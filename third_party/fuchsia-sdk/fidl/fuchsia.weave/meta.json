@@ -7,6 +7,7 @@
   "root": "fidl/fuchsia.weave",
   "sources": [
     "fidl/fuchsia.weave/auth.fidl",
+    "fidl/fuchsia.weave/bootstrap.fidl",
     "fidl/fuchsia.weave/common.fidl",
     "fidl/fuchsia.weave/weavestack.fidl"
   ],

@@ -16,6 +16,7 @@ fidl_library("fuchsia.web") {
     "../fuchsia.media.sessions2",
     "../fuchsia.mem",
     "../fuchsia.net.http",
+    "../fuchsia.settings",
     "../fuchsia.ui.gfx",
     "../fuchsia.ui.views",
   ]

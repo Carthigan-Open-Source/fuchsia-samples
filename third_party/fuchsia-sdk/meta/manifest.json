@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20201109.2.1",
+  "id": "0.20201110.0.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -322,6 +322,10 @@
     },
     {
       "meta": "fidl/fuchsia.memorypressure/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.metrics/meta.json",
       "type": "fidl_library"
     },
     {
