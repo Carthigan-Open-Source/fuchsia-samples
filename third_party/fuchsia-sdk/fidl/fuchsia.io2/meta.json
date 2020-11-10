@@ -1,0 +1,29 @@
+{
+  "deps": [
+    "zx",
+    "fuchsia.mem"
+  ],
+  "name": "fuchsia.io2",
+  "root": "fidl/fuchsia.io2",
+  "sources": [
+    "fidl/fuchsia.io2/connection-info.fidl",
+    "fidl/fuchsia.io2/connection-options.fidl",
+    "fidl/fuchsia.io2/connector.fidl",
+    "fidl/fuchsia.io2/debuglog.fidl",
+    "fidl/fuchsia.io2/deprecated.fidl",
+    "fidl/fuchsia.io2/directory-entry.fidl",
+    "fidl/fuchsia.io2/directory-iterator.fidl",
+    "fidl/fuchsia.io2/directory-watcher.fidl",
+    "fidl/fuchsia.io2/directory.fidl",
+    "fidl/fuchsia.io2/file.fidl",
+    "fidl/fuchsia.io2/io2.fidl",
+    "fidl/fuchsia.io2/locking.fidl",
+    "fidl/fuchsia.io2/memory.fidl",
+    "fidl/fuchsia.io2/node-attributes.fidl",
+    "fidl/fuchsia.io2/node.fidl",
+    "fidl/fuchsia.io2/pipe.fidl",
+    "fidl/fuchsia.io2/posix-socket.fidl",
+    "fidl/fuchsia.io2/rights-abilities.fidl"
+  ],
+  "type": "fidl_library"
+}
