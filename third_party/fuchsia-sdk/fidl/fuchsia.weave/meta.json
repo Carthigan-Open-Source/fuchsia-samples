@@ -1,7 +1,8 @@
 {
   "deps": [
     "fuchsia.mem",
-    "fuchsia.net"
+    "fuchsia.net",
+    "fuchsia.wlan.policy"
   ],
   "name": "fuchsia.weave",
   "root": "fidl/fuchsia.weave",
