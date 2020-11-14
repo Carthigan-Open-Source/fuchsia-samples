@@ -157,6 +157,14 @@ class FidlDecoder final : public BaseVisitor<Byte> {
   Status VisitHandleInfo(Position handle_position, HandlePointer handle,
                          zx_rights_t required_handle_rights,
                          zx_obj_type_t required_handle_subtype) {
+// Disable this function for clang static analyzer because:
+//   This function would never be called in Validate mode, however, the function is compiled with
+//   Validate mode in compile time even though mode would never be Validate in run time.
+//   The clang static analyzer could not associate the runtime mode with compile time 'mode', so it
+//   would construct a code path with compile time mode as Validate and runtime mode as Decode,
+//   causing 'AssignInDecode' function to be called with Validate mode and causing
+//   'received_handle' to be leaked.
+#ifndef __clang_analyzer__
     assert(mode == Mode::Decode);
     assert(has_handle_infos());
     zx_handle_info_t received_handle_info = handle_infos()[handle_idx_];
@@ -210,6 +218,7 @@ class FidlDecoder final : public BaseVisitor<Byte> {
     AssignInDecode<mode>(handle, received_handle);
     handle_idx_++;
     return Status::kSuccess;
+#endif //  #ifndef __clang_analyzer__
   }
 
   Status VisitHandle(Position handle_position, HandlePointer handle,
@@ -284,7 +293,12 @@ class FidlDecoder final : public BaseVisitor<Byte> {
     // If we do not have the coding table for this payload,
     // treat it as unknown and close its contained handles
     if (unlikely(envelope->num_handles > 0)) {
-      if (unknown_handle_idx_ + envelope->num_handles > ZX_CHANNEL_MAX_MSG_HANDLES) {
+      uint32_t total_unknown_handles;
+      if (add_overflow(unknown_handle_idx_, envelope->num_handles, &total_unknown_handles)) {
+        SetError("number of unknown handles overflows");
+        return Status::kConstraintViolationError;
+      }
+      if (total_unknown_handles > ZX_CHANNEL_MAX_MSG_HANDLES) {
         SetError("number of unknown handles exceeds unknown handle array size");
         return Status::kConstraintViolationError;
       }

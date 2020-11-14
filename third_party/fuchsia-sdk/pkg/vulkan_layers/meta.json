@@ -12,7 +12,8 @@
   "name": "vulkan_layers",
   "resources": [
     "pkg/vulkan_layers/data/vulkan/explicit_layer.d/VkLayer_khronos_validation.json",
-    "pkg/vulkan_layers/data/vulkan/explicit_layer.d/VkLayer_image_pipe_swapchain.json"
+    "pkg/vulkan_layers/data/vulkan/explicit_layer.d/VkLayer_image_pipe_swapchain.json",
+    "pkg/vulkan_layers/data/vulkan/explicit_layer.d/VkLayer_compact_image.json"
   ],
   "root": "pkg/vulkan_layers",
   "type": "loadable_module"

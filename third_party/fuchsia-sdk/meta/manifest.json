@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20201113.2.2",
+  "id": "0.20201114.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -886,6 +886,10 @@
     },
     {
       "meta": "tools/x64/symbolize-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/symbolizer-meta.json",
       "type": "host_tool"
     },
     {
