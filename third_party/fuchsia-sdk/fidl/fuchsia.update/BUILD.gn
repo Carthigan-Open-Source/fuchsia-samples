@@ -10,8 +10,11 @@ import("../../build/fidl_library.gni")
 fidl_library("fuchsia.update") {
   library_name = "update"
   namespace = "fuchsia"
-  public_deps = []
-  sources = [ "update.fidl" ]
+  public_deps = [ "../zx" ]
+  sources = [
+    "commit.fidl",
+    "update.fidl",
+  ]
 }
 
 group("all") {
