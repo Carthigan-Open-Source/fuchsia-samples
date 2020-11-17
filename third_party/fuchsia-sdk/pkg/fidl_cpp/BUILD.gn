@@ -11,11 +11,9 @@ fuchsia_sdk_pkg("fidl_cpp") {
   sources = [
     "include/lib/fidl/cpp/binding.h",
     "include/lib/fidl/cpp/binding_set.h",
-    "include/lib/fidl/cpp/enum.h",
     "include/lib/fidl/cpp/event_sender.h",
     "include/lib/fidl/cpp/interface_ptr.h",
     "include/lib/fidl/cpp/interface_ptr_set.h",
-    "include/lib/fidl/cpp/internal/bitset.h",
     "include/lib/fidl/cpp/internal/header.h",
     "include/lib/fidl/cpp/internal/implementation.h",
     "include/lib/fidl/cpp/internal/message_handler.h",
