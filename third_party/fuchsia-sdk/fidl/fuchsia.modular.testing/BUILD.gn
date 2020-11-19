@@ -11,6 +11,7 @@ fidl_library("fuchsia.modular.testing") {
   library_name = "testing"
   namespace = "fuchsia.modular"
   public_deps = [
+    "../fuchsia.element",
     "../fuchsia.mem",
     "../fuchsia.modular",
     "../fuchsia.modular.session",

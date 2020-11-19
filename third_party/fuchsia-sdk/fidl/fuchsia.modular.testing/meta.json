@@ -1,5 +1,6 @@
 {
   "deps": [
+    "fuchsia.element",
     "fuchsia.mem",
     "fuchsia.modular",
     "fuchsia.modular.session",
