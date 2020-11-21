@@ -1,0 +1,11 @@
+{
+  "deps": [
+    "zx"
+  ],
+  "name": "fuchsia.buildinfo",
+  "root": "fidl/fuchsia.buildinfo",
+  "sources": [
+    "fidl/fuchsia.buildinfo/buildinfo.fidl"
+  ],
+  "type": "fidl_library"
+}

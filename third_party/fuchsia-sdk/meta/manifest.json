@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20201120.3.1",
+  "id": "0.20201121.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -114,6 +114,10 @@
     },
     {
       "meta": "fidl/fuchsia.bluetooth/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.buildinfo/meta.json",
       "type": "fidl_library"
     },
     {
@@ -433,6 +437,10 @@
       "type": "fidl_library"
     },
     {
+      "meta": "fidl/fuchsia.thread/meta.json",
+      "type": "fidl_library"
+    },
+    {
       "meta": "fidl/fuchsia.tracing.provider/meta.json",
       "type": "fidl_library"
     },
@@ -717,6 +725,10 @@
       "type": "host_tool"
     },
     {
+      "meta": "tools/arm64/fconfig-meta.json",
+      "type": "host_tool"
+    },
+    {
       "meta": "tools/arm64/ffx-meta.json",
       "type": "host_tool"
     },
@@ -730,6 +742,18 @@
     },
     {
       "meta": "tools/arm64/fidlgen-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/arm64/fpublish-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/arm64/fserve-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/arm64/fssh-meta.json",
       "type": "host_tool"
     },
     {
@@ -845,6 +869,10 @@
       "type": "host_tool"
     },
     {
+      "meta": "tools/x64/fconfig-meta.json",
+      "type": "host_tool"
+    },
+    {
       "meta": "tools/x64/ffx-meta.json",
       "type": "host_tool"
     },
@@ -862,6 +890,18 @@
     },
     {
       "meta": "tools/x64/fidlgen-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/fpublish-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/fserve-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/fssh-meta.json",
       "type": "host_tool"
     },
     {
