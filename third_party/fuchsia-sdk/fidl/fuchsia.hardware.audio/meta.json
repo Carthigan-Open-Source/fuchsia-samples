@@ -6,6 +6,7 @@
   "root": "fidl/fuchsia.hardware.audio",
   "sources": [
     "fidl/fuchsia.hardware.audio/audio.fidl",
+    "fidl/fuchsia.hardware.audio/codec.fidl",
     "fidl/fuchsia.hardware.audio/dai.fidl",
     "fidl/fuchsia.hardware.audio/dai_format.fidl",
     "fidl/fuchsia.hardware.audio/ring_buffer.fidl",
