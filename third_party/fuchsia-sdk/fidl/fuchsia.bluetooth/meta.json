@@ -6,10 +6,10 @@
     "fidl/fuchsia.bluetooth/address.fidl",
     "fidl/fuchsia.bluetooth/appearance.fidl",
     "fidl/fuchsia.bluetooth/connection_role.fidl",
+    "fidl/fuchsia.bluetooth/deprecated.fidl",
     "fidl/fuchsia.bluetooth/device_class.fidl",
+    "fidl/fuchsia.bluetooth/device_name.fidl",
     "fidl/fuchsia.bluetooth/id.fidl",
-    "fidl/fuchsia.bluetooth/nullables.fidl",
-    "fidl/fuchsia.bluetooth/status.fidl",
     "fidl/fuchsia.bluetooth/uuid.fidl"
   ],
   "type": "fidl_library"
