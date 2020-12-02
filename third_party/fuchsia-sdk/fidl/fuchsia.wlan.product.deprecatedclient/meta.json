@@ -1,0 +1,9 @@
+{
+  "deps": [],
+  "name": "fuchsia.wlan.product.deprecatedclient",
+  "root": "fidl/fuchsia.wlan.product.deprecatedclient",
+  "sources": [
+    "fidl/fuchsia.wlan.product.deprecatedclient/wlan_deprecated_client.fidl"
+  ],
+  "type": "fidl_library"
+}
