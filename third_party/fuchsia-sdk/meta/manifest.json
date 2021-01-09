@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "0.20210109.0.1",
+  "id": "0.20210109.2.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -749,6 +749,10 @@
       "type": "host_tool"
     },
     {
+      "meta": "tools/arm64/fvdl-meta.json",
+      "type": "host_tool"
+    },
+    {
       "meta": "tools/arm64/fvm-meta.json",
       "type": "host_tool"
     },
@@ -894,6 +898,10 @@
     },
     {
       "meta": "tools/x64/fssh-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/fvdl-meta.json",
       "type": "host_tool"
     },
     {
