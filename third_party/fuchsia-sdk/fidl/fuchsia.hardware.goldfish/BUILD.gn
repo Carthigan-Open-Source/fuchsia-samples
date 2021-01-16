@@ -15,6 +15,7 @@ fidl_library("fuchsia.hardware.goldfish") {
     "goldfish_address_space.fidl",
     "goldfish_control.fidl",
     "goldfish_pipe.fidl",
+    "goldfish_sync.fidl",
   ]
 }
 

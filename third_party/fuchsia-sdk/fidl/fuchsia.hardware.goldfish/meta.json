@@ -7,7 +7,8 @@
   "sources": [
     "fidl/fuchsia.hardware.goldfish/goldfish_address_space.fidl",
     "fidl/fuchsia.hardware.goldfish/goldfish_control.fidl",
-    "fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl"
+    "fidl/fuchsia.hardware.goldfish/goldfish_pipe.fidl",
+    "fidl/fuchsia.hardware.goldfish/goldfish_sync.fidl"
   ],
   "type": "fidl_library"
 }
