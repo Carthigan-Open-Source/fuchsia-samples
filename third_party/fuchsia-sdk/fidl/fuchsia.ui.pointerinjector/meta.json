@@ -1,5 +1,6 @@
 {
   "deps": [
+    "fuchsia.input.report",
     "fuchsia.ui.views",
     "zx"
   ],

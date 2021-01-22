@@ -1,7 +1,7 @@
 {
   "deps": [
-    "zx",
-    "fuchsia.diagnostics"
+    "fuchsia.diagnostics",
+    "zx"
   ],
   "name": "fuchsia.logger",
   "root": "fidl/fuchsia.logger",

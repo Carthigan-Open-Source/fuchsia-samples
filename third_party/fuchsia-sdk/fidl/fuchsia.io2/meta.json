@@ -1,7 +1,7 @@
 {
   "deps": [
-    "zx",
-    "fuchsia.mem"
+    "fuchsia.mem",
+    "zx"
   ],
   "name": "fuchsia.io2",
   "root": "fidl/fuchsia.io2",

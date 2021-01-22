@@ -11,6 +11,7 @@ fidl_library("fuchsia.ui.pointerinjector") {
   library_name = "pointerinjector"
   namespace = "fuchsia.ui"
   public_deps = [
+    "../fuchsia.input.report",
     "../fuchsia.ui.views",
     "../zx",
   ]
