@@ -45,6 +45,7 @@ fuchsia_sdk_pkg("vfs_cpp") {
   include_dirs = [ "include" ]
   public_deps = [
     "../../fidl/fuchsia.io",
+    "../../fidl/fuchsia.io2",
     "../async",
     "../fdio",
     "../fidl_cpp",

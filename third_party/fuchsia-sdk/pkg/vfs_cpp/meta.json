@@ -7,7 +7,8 @@
     "zx"
   ],
   "fidl_deps": [
-    "fuchsia.io"
+    "fuchsia.io",
+    "fuchsia.io2"
   ],
   "headers": [
     "pkg/vfs_cpp/include/lib/vfs/cpp/composed_service_dir.h",

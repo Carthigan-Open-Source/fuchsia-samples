@@ -16,6 +16,7 @@
     "fidl/fuchsia.io2/directory-watcher.fidl",
     "fidl/fuchsia.io2/directory.fidl",
     "fidl/fuchsia.io2/file.fidl",
+    "fidl/fuchsia.io2/inotify.fidl",
     "fidl/fuchsia.io2/io2.fidl",
     "fidl/fuchsia.io2/locking.fidl",
     "fidl/fuchsia.io2/memory.fidl",
