@@ -839,6 +839,9 @@ _ZX_SYSCALL_DECL(system_get_num_cpus, uint32_t, __CONST, 0,
 _ZX_SYSCALL_DECL(system_get_version_string, zx_string_view_t, __CONST, 0,
     (), (void))
 
+_ZX_SYSCALL_DECL(system_get_page_size, uint32_t, __CONST, 0,
+    (), (void))
+
 _ZX_SYSCALL_DECL(system_get_physmem, uint64_t, /* no attributes */, 0,
     (), (void))
 

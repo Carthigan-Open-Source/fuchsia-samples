@@ -10,7 +10,10 @@ import("../../build/fidl_library.gni")
 fidl_library("fuchsia.mediacodec") {
   library_name = "mediacodec"
   namespace = "fuchsia"
-  public_deps = [ "../fuchsia.media" ]
+  public_deps = [
+    "../fuchsia.media",
+    "../zx",
+  ]
   sources = [ "codec_factory.fidl" ]
 }
 
