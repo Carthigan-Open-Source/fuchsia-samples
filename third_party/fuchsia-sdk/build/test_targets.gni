@@ -169,6 +169,7 @@ template("fuchsia_sdk_test_cc_source_targets") {
       "${fuchsia_sdk}/pkg/modular_cpp:all",
       "${fuchsia_sdk}/pkg/modular_testing_cpp:all",
       "${fuchsia_sdk}/pkg/scenic_cpp:all",
+      "${fuchsia_sdk}/pkg/stdcompat:all",
       "${fuchsia_sdk}/pkg/sys_cpp:all",
       "${fuchsia_sdk}/pkg/sys_cpp_testing:all",
       "${fuchsia_sdk}/pkg/sys_inspect_cpp:all",

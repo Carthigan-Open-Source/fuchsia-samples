@@ -138,6 +138,7 @@
     "pkg/modular_cpp/BUILD.gn",
     "pkg/modular_testing_cpp/BUILD.gn",
     "pkg/scenic_cpp/BUILD.gn",
+    "pkg/stdcompat/BUILD.gn",
     "pkg/svc/BUILD.gn",
     "pkg/sync/BUILD.gn",
     "pkg/sys_cpp/BUILD.gn",
