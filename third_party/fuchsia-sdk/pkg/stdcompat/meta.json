@@ -3,6 +3,7 @@
   "deps": [],
   "fidl_deps": [],
   "headers": [
+    "pkg/stdcompat/include/lib/stdcompat/memory.h",
     "pkg/stdcompat/include/lib/stdcompat/optional.h",
     "pkg/stdcompat/include/lib/stdcompat/source_location.h",
     "pkg/stdcompat/include/lib/stdcompat/string_view.h",
