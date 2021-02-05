@@ -3,6 +3,7 @@
   "deps": [
     "fdio",
     "fit",
+    "stdcompat",
     "zx"
   ],
   "fidl_deps": [],
