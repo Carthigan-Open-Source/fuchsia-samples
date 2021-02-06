@@ -10,6 +10,7 @@ import("../../build/fuchsia_sdk_pkg.gni")
 fuchsia_sdk_pkg("stdcompat") {
   sources = [
     "include/lib/stdcompat/bit.h",
+    "include/lib/stdcompat/internal/bit.h",
     "include/lib/stdcompat/internal/constructors.h",
     "include/lib/stdcompat/internal/exception.h",
     "include/lib/stdcompat/internal/storage.h",

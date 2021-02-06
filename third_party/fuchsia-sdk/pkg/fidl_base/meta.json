@@ -1,7 +1,8 @@
 {
   "banjo_deps": [],
   "deps": [
-    "fit"
+    "fit",
+    "stdcompat"
   ],
   "fidl_deps": [],
   "headers": [
