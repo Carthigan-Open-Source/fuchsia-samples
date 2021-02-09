@@ -15,6 +15,7 @@ fuchsia_sdk_pkg("stdcompat") {
     "include/lib/stdcompat/internal/exception.h",
     "include/lib/stdcompat/internal/storage.h",
     "include/lib/stdcompat/internal/utility.h",
+    "include/lib/stdcompat/iterator.h",
     "include/lib/stdcompat/memory.h",
     "include/lib/stdcompat/optional.h",
     "include/lib/stdcompat/source_location.h",
