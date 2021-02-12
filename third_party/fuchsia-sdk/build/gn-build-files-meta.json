@@ -11,7 +11,6 @@
     "fidl/fuchsia.bluetooth.sys/BUILD.gn",
     "fidl/fuchsia.bluetooth/BUILD.gn",
     "fidl/fuchsia.buildinfo/BUILD.gn",
-    "fidl/fuchsia.camera/BUILD.gn",
     "fidl/fuchsia.camera2.hal/BUILD.gn",
     "fidl/fuchsia.camera2/BUILD.gn",
     "fidl/fuchsia.camera3/BUILD.gn",
