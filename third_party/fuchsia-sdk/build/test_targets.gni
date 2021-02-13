@@ -37,6 +37,7 @@ template("fuchsia_sdk_test_fidl_targets") {
       "${fuchsia_sdk}/fidl/fuchsia.bluetooth.le:all",
       "${fuchsia_sdk}/fidl/fuchsia.bluetooth.sys:all",
       "${fuchsia_sdk}/fidl/fuchsia.buildinfo:all",
+      "${fuchsia_sdk}/fidl/fuchsia.camera:all",
       "${fuchsia_sdk}/fidl/fuchsia.camera2:all",
       "${fuchsia_sdk}/fidl/fuchsia.camera2.hal:all",
       "${fuchsia_sdk}/fidl/fuchsia.camera3:all",

@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "2.20210213.1.1",
+  "id": "2.20210213.2.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -118,6 +118,10 @@
     },
     {
       "meta": "fidl/fuchsia.buildinfo/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.camera/meta.json",
       "type": "fidl_library"
     },
     {
