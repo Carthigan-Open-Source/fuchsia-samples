@@ -4,6 +4,7 @@
     "fidl_cpp",
     "fit",
     "images_cpp",
+    "stdcompat",
     "syslog",
     "zx"
   ],

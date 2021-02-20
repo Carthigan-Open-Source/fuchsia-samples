@@ -32,6 +32,7 @@ fuchsia_sdk_pkg("scenic_cpp") {
     "../fidl_cpp",
     "../fit",
     "../images_cpp",
+    "../stdcompat",
     "../syslog",
     "../zx",
   ]
