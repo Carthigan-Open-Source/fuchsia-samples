@@ -1,13 +1,13 @@
 {
   "binaries": {
     "arm64": {
-      "debug": ".build-id/f2/c6be2ecf2802df.debug",
+      "debug": ".build-id/42/a3513e1c605480.debug",
       "dist": "arch/arm64/dist/libfdio.so",
       "dist_path": "lib/libfdio.so",
       "link": "arch/arm64/lib/libfdio.so"
     },
     "x64": {
-      "debug": ".build-id/07/d5e92f9b5debf6.debug",
+      "debug": ".build-id/24/954279be5373fb.debug",
       "dist": "arch/x64/dist/libfdio.so",
       "dist_path": "lib/libfdio.so",
       "link": "arch/x64/lib/libfdio.so"
@@ -20,6 +20,7 @@
     "pkg/fdio/include/lib/fdio/fd.h",
     "pkg/fdio/include/lib/fdio/fdio.h",
     "pkg/fdio/include/lib/fdio/io.h",
+    "pkg/fdio/include/lib/fdio/inotify.h",
     "pkg/fdio/include/lib/fdio/limits.h",
     "pkg/fdio/include/lib/fdio/namespace.h",
     "pkg/fdio/include/lib/fdio/private.h",

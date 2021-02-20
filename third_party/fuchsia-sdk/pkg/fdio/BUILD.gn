@@ -15,6 +15,7 @@ fuchsia_sdk_pkg("fdio") {
     "include/lib/fdio/directory.h",
     "include/lib/fdio/fd.h",
     "include/lib/fdio/fdio.h",
+    "include/lib/fdio/inotify.h",
     "include/lib/fdio/io.h",
     "include/lib/fdio/limits.h",
     "include/lib/fdio/namespace.h",
