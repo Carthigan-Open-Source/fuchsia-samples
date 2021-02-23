@@ -2,11 +2,13 @@
   "binaries": {
     "arm64": [
       "arch/arm64/dist/VkLayer_khronos_validation.so",
-      "arch/arm64/dist/VkLayer_image_pipe_swapchain.so"
+      "arch/arm64/dist/VkLayer_image_pipe_swapchain.so",
+      "arch/arm64/dist/VkLayer_compact_image.so"
     ],
     "x64": [
       "arch/x64/dist/VkLayer_khronos_validation.so",
-      "arch/x64/dist/VkLayer_image_pipe_swapchain.so"
+      "arch/x64/dist/VkLayer_image_pipe_swapchain.so",
+      "arch/x64/dist/VkLayer_compact_image.so"
     ]
   },
   "name": "vulkan_layers",
