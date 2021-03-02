@@ -5,6 +5,7 @@
   "headers": [
     "pkg/stdcompat/include/lib/stdcompat/bit.h",
     "pkg/stdcompat/include/lib/stdcompat/cstddef.h",
+    "pkg/stdcompat/include/lib/stdcompat/functional.h",
     "pkg/stdcompat/include/lib/stdcompat/iterator.h",
     "pkg/stdcompat/include/lib/stdcompat/memory.h",
     "pkg/stdcompat/include/lib/stdcompat/optional.h",
@@ -17,9 +18,11 @@
     "pkg/stdcompat/include/lib/stdcompat/version.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/bit.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/constructors.h",
+    "pkg/stdcompat/include/lib/stdcompat/internal/functional.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/exception.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/span.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/storage.h",
+    "pkg/stdcompat/include/lib/stdcompat/internal/type_traits.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/utility.h"
   ],
   "include_dir": "pkg/stdcompat/include",
