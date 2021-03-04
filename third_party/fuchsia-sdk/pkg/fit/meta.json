@@ -15,7 +15,6 @@
     "pkg/fit/include/lib/fit/function_traits.h",
     "pkg/fit/include/lib/fit/in_place_internal.h",
     "pkg/fit/include/lib/fit/nullable.h",
-    "pkg/fit/include/lib/fit/optional.h",
     "pkg/fit/include/lib/fit/promise.h",
     "pkg/fit/include/lib/fit/promise_internal.h",
     "pkg/fit/include/lib/fit/result.h",

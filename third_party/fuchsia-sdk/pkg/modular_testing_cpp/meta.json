@@ -5,6 +5,7 @@
     "async-loop-default",
     "fit",
     "modular_cpp",
+    "stdcompat",
     "sys_cpp"
   ],
   "fidl_deps": [
