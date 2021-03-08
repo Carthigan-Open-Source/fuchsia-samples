@@ -7,7 +7,7 @@
       "link": "arch/arm64/lib/libmemfs.so"
     },
     "x64": {
-      "debug": ".build-id/29/098e2468fd09da.debug",
+      "debug": ".build-id/eb/bd712f40c09fbf.debug",
       "dist": "arch/x64/dist/libmemfs.so",
       "dist_path": "lib/libmemfs.so",
       "link": "arch/x64/lib/libmemfs.so"

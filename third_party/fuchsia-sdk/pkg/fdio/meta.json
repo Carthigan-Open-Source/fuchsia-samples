@@ -7,7 +7,7 @@
       "link": "arch/arm64/lib/libfdio.so"
     },
     "x64": {
-      "debug": ".build-id/07/80cde982803950.debug",
+      "debug": ".build-id/29/75c3fb1ab86aef.debug",
       "dist": "arch/x64/dist/libfdio.so",
       "dist_path": "lib/libfdio.so",
       "link": "arch/x64/lib/libfdio.so"

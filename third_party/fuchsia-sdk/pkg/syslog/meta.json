@@ -7,7 +7,7 @@
       "link": "arch/arm64/lib/libsyslog.so"
     },
     "x64": {
-      "debug": ".build-id/52/10cfe1ca2f5248.debug",
+      "debug": ".build-id/3d/92a14b180d71e6.debug",
       "dist": "arch/x64/dist/libsyslog.so",
       "dist_path": "lib/libsyslog.so",
       "link": "arch/x64/lib/libsyslog.so"
