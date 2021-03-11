@@ -13,6 +13,7 @@ fidl_library("fuchsia.component.runner") {
   public_deps = [
     "../fuchsia.component",
     "../fuchsia.data",
+    "../fuchsia.diagnostics.types",
     "../fuchsia.io",
     "../fuchsia.url",
   ]
