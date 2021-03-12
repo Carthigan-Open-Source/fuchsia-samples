@@ -1,0 +1,15 @@
+{
+  "banjo_deps": [],
+  "deps": [
+    "fit"
+  ],
+  "fidl_deps": [],
+  "headers": [
+    "pkg/fit-promise/include/lib/fit/do-not-include.h"
+  ],
+  "include_dir": "pkg/fit-promise/include",
+  "name": "fit-promise",
+  "root": "pkg/fit-promise",
+  "sources": [],
+  "type": "cc_source_library"
+}

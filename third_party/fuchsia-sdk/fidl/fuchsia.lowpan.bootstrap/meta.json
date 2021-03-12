@@ -1,0 +1,11 @@
+{
+  "deps": [
+    "fuchsia.mem"
+  ],
+  "name": "fuchsia.lowpan.bootstrap",
+  "root": "fidl/fuchsia.lowpan.bootstrap",
+  "sources": [
+    "fidl/fuchsia.lowpan.bootstrap/thread.fidl"
+  ],
+  "type": "fidl_library"
+}

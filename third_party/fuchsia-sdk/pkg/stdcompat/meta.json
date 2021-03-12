@@ -12,6 +12,7 @@
     "pkg/stdcompat/include/lib/stdcompat/source_location.h",
     "pkg/stdcompat/include/lib/stdcompat/span.h",
     "pkg/stdcompat/include/lib/stdcompat/string_view.h",
+    "pkg/stdcompat/include/lib/stdcompat/tuple.h",
     "pkg/stdcompat/include/lib/stdcompat/type_traits.h",
     "pkg/stdcompat/include/lib/stdcompat/utility.h",
     "pkg/stdcompat/include/lib/stdcompat/variant.h",
@@ -22,6 +23,7 @@
     "pkg/stdcompat/include/lib/stdcompat/internal/exception.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/span.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/storage.h",
+    "pkg/stdcompat/include/lib/stdcompat/internal/tuple.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/type_traits.h",
     "pkg/stdcompat/include/lib/stdcompat/internal/utility.h"
   ],
