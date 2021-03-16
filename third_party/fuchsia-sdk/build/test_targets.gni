@@ -116,7 +116,6 @@ template("fuchsia_sdk_test_fidl_targets") {
       "${fuchsia_sdk}/fidl/fuchsia.sys.test:all",
       "${fuchsia_sdk}/fidl/fuchsia.sysinfo:all",
       "${fuchsia_sdk}/fidl/fuchsia.sysmem:all",
-      "${fuchsia_sdk}/fidl/fuchsia.thread:all",
       "${fuchsia_sdk}/fidl/fuchsia.tracing.provider:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.activity:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.activity.control:all",

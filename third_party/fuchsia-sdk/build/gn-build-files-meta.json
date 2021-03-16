@@ -90,7 +90,6 @@
     "fidl/fuchsia.sys/BUILD.gn",
     "fidl/fuchsia.sysinfo/BUILD.gn",
     "fidl/fuchsia.sysmem/BUILD.gn",
-    "fidl/fuchsia.thread/BUILD.gn",
     "fidl/fuchsia.tracing.provider/BUILD.gn",
     "fidl/fuchsia.ui.activity.control/BUILD.gn",
     "fidl/fuchsia.ui.activity/BUILD.gn",
