@@ -8,6 +8,7 @@
     "fidl/fuchsia.hardware.audio/audio.fidl",
     "fidl/fuchsia.hardware.audio/codec.fidl",
     "fidl/fuchsia.hardware.audio/dai.fidl",
+    "fidl/fuchsia.hardware.audio/dai_connect.fidl",
     "fidl/fuchsia.hardware.audio/dai_format.fidl",
     "fidl/fuchsia.hardware.audio/ring_buffer.fidl",
     "fidl/fuchsia.hardware.audio/stream.fidl"
