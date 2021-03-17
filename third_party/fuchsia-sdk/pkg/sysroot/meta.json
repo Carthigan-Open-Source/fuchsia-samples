@@ -4,8 +4,8 @@
   "versions": {
     "arm64": {
       "debug_libs": [
-        ".build-id/3e/d6d9fd2ca05aa8.debug",
-        ".build-id/bc/5ac8748a0f67c3.debug",
+        ".build-id/d6/646946340925d2.debug",
+        ".build-id/58/b9b40f327749fc.debug",
         ".build-id/17/df9146a201abfa.debug"
       ],
       "dist_dir": "arch/arm64/sysroot",
