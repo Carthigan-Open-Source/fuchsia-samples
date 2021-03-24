@@ -17,6 +17,7 @@ fidl_library("fuchsia.ui.scenic") {
     "../fuchsia.sysmem",
     "../fuchsia.ui.gfx",
     "../fuchsia.ui.input",
+    "../fuchsia.ui.pointer",
     "../fuchsia.ui.views",
     "../zx",
   ]

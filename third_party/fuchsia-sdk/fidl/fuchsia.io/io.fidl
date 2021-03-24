@@ -189,7 +189,8 @@ protocol Node {
     ///
     /// The `OPEN_RIGHT_*` bits in `flags` request corresponding rights over the resulting
     /// cloned object.
-    /// The cloned object must have rights less than or equal to the original object.
+    /// The cloned object must have rights less than or equal to the original object, otherwise
+    /// returns `ZX_ERR_ACCESS_DENIED`.
     /// Alternatively, pass `CLONE_FLAG_SAME_RIGHTS` to inherit the rights on the source connection.
     /// It is invalid to pass any of the `OPEN_RIGHT_*` flags together with
     /// `CLONE_FLAG_SAME_RIGHTS`.
@@ -226,7 +227,8 @@ protocol Node {
     /// Updates information about the node.
     /// `flags` may be any of `NODE_ATTRIBUTE_FLAG_*`.
     ///
-    /// This method requires following rights: `OPEN_RIGHT_WRITABLE`.
+    /// This method requires following rights: `OPEN_RIGHT_WRITABLE`, otherwise returns
+    /// `ZX_ERR_BAD_HANDLE`.
     SetAttr(uint32 flags, NodeAttributes attributes) -> (zx.status s);
 
     /// Acquires the `Directory.Open` rights and flags used to access this file.
