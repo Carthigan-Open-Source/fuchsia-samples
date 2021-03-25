@@ -20,7 +20,10 @@ fuchsia_sdk_pkg("async") {
     "ops.c",
   ]
   include_dirs = [ "include" ]
-  public_deps = [ "../fit" ]
+  public_deps = [
+    "../fit",
+    "../fit-promise",
+  ]
 }
 
 group("all") {

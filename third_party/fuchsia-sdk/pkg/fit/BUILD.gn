@@ -9,34 +9,17 @@ import("../../build/fuchsia_sdk_pkg.gni")
 
 fuchsia_sdk_pkg("fit") {
   sources = [
-    "barrier.cc",
-    "include/lib/fit/barrier.h",
-    "include/lib/fit/bridge.h",
-    "include/lib/fit/bridge_internal.h",
     "include/lib/fit/constructors_internal.h",
     "include/lib/fit/defer.h",
     "include/lib/fit/function.h",
     "include/lib/fit/function_internal.h",
     "include/lib/fit/function_traits.h",
-    "include/lib/fit/in_place_internal.h",
     "include/lib/fit/nullable.h",
-    "include/lib/fit/promise.h",
-    "include/lib/fit/promise_internal.h",
-    "include/lib/fit/result.h",
-    "include/lib/fit/scheduler.h",
-    "include/lib/fit/scope.h",
-    "include/lib/fit/sequencer.h",
-    "include/lib/fit/single_threaded_executor.h",
     "include/lib/fit/storage_internal.h",
     "include/lib/fit/thread_checker.h",
     "include/lib/fit/thread_safety.h",
     "include/lib/fit/traits.h",
     "include/lib/fit/utility_internal.h",
-    "promise.cc",
-    "scheduler.cc",
-    "scope.cc",
-    "sequencer.cc",
-    "single_threaded_executor.cc",
   ]
   include_dirs = [ "include" ]
   public_deps = [ "../stdcompat" ]

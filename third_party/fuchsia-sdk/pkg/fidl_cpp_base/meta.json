@@ -4,6 +4,7 @@
     "fidl",
     "fidl_base",
     "fit",
+    "fit-promise",
     "stdcompat",
     "zx"
   ],

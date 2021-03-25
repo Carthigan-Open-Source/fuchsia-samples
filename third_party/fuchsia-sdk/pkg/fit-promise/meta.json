@@ -1,15 +1,33 @@
 {
   "banjo_deps": [],
   "deps": [
-    "fit"
+    "fit",
+    "stdcompat"
   ],
   "fidl_deps": [],
   "headers": [
-    "pkg/fit-promise/include/lib/fit/do-not-include.h"
+    "pkg/fit-promise/include/lib/fit/barrier.h",
+    "pkg/fit-promise/include/lib/fit/bridge.h",
+    "pkg/fit-promise/include/lib/fit/bridge_internal.h",
+    "pkg/fit-promise/include/lib/fit/in_place_internal.h",
+    "pkg/fit-promise/include/lib/fit/promise.h",
+    "pkg/fit-promise/include/lib/fit/promise_internal.h",
+    "pkg/fit-promise/include/lib/fit/result.h",
+    "pkg/fit-promise/include/lib/fit/scheduler.h",
+    "pkg/fit-promise/include/lib/fit/scope.h",
+    "pkg/fit-promise/include/lib/fit/sequencer.h",
+    "pkg/fit-promise/include/lib/fit/single_threaded_executor.h"
   ],
   "include_dir": "pkg/fit-promise/include",
   "name": "fit-promise",
   "root": "pkg/fit-promise",
-  "sources": [],
+  "sources": [
+    "pkg/fit-promise/barrier.cc",
+    "pkg/fit-promise/promise.cc",
+    "pkg/fit-promise/scheduler.cc",
+    "pkg/fit-promise/scope.cc",
+    "pkg/fit-promise/sequencer.cc",
+    "pkg/fit-promise/single_threaded_executor.cc"
+  ],
   "type": "cc_source_library"
 }

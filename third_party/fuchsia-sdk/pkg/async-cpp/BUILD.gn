@@ -29,6 +29,7 @@ fuchsia_sdk_pkg("async-cpp") {
   public_deps = [
     "../async",
     "../fit",
+    "../fit-promise",
     "../zx",
   ]
 }

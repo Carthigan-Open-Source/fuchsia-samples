@@ -2,7 +2,7 @@
   "banjo_deps": [],
   "deps": [
     "fdio",
-    "fit",
+    "fit-promise",
     "stdcompat",
     "zx"
   ],

@@ -46,6 +46,7 @@ fuchsia_sdk_pkg("fidl_cpp") {
     "../fidl",
     "../fidl_cpp_sync",
     "../fit",
+    "../fit-promise",
     "../stdcompat",
     "../zx",
   ]

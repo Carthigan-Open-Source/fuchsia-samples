@@ -35,7 +35,7 @@ fuchsia_sdk_pkg("inspect") {
   include_dirs = [ "include" ]
   public_deps = [
     "../fdio",
-    "../fit",
+    "../fit-promise",
     "../stdcompat",
     "../zx",
   ]

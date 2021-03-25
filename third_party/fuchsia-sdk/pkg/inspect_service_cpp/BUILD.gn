@@ -18,6 +18,7 @@ fuchsia_sdk_pkg("inspect_service_cpp") {
   public_deps = [
     "../../fidl/fuchsia.inspect",
     "../async-cpp",
+    "../fit-promise",
     "../inspect",
   ]
 }

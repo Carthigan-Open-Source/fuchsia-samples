@@ -3,6 +3,7 @@
   "deps": [
     "async",
     "fit",
+    "fit-promise",
     "zx"
   ],
   "fidl_deps": [],

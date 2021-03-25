@@ -2,6 +2,7 @@
   "banjo_deps": [],
   "deps": [
     "async-cpp",
+    "fit-promise",
     "inspect"
   ],
   "fidl_deps": [
