@@ -83,6 +83,7 @@
     "fidl/fuchsia.process/BUILD.gn",
     "fidl/fuchsia.recovery.ui/BUILD.gn",
     "fidl/fuchsia.recovery/BUILD.gn",
+    "fidl/fuchsia.scenic.allocation/BUILD.gn",
     "fidl/fuchsia.scenic.scheduling/BUILD.gn",
     "fidl/fuchsia.settings.policy/BUILD.gn",
     "fidl/fuchsia.settings/BUILD.gn",

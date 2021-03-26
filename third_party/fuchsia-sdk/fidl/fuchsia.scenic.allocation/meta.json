@@ -1,0 +1,12 @@
+{
+  "deps": [
+    "fuchsia.sysmem",
+    "zx"
+  ],
+  "name": "fuchsia.scenic.allocation",
+  "root": "fidl/fuchsia.scenic.allocation",
+  "sources": [
+    "fidl/fuchsia.scenic.allocation/allocator.fidl"
+  ],
+  "type": "fidl_library"
+}

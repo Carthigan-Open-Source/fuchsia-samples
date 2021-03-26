@@ -2,6 +2,7 @@
   "deps": [
     "fuchsia.images",
     "fuchsia.mem",
+    "fuchsia.scenic.allocation",
     "fuchsia.ui.views",
     "zx"
   ],

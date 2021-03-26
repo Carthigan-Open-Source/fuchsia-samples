@@ -109,6 +109,7 @@ template("fuchsia_sdk_test_fidl_targets") {
       "${fuchsia_sdk}/fidl/fuchsia.process:all",
       "${fuchsia_sdk}/fidl/fuchsia.recovery:all",
       "${fuchsia_sdk}/fidl/fuchsia.recovery.ui:all",
+      "${fuchsia_sdk}/fidl/fuchsia.scenic.allocation:all",
       "${fuchsia_sdk}/fidl/fuchsia.scenic.scheduling:all",
       "${fuchsia_sdk}/fidl/fuchsia.settings:all",
       "${fuchsia_sdk}/fidl/fuchsia.settings.policy:all",
