@@ -28,6 +28,7 @@ template("fuchsia_sdk_test_fidl_targets") {
     deps = [
       "${fuchsia_sdk}/fidl/fuchsia.accessibility.gesture:all",
       "${fuchsia_sdk}/fidl/fuchsia.accessibility.semantics:all",
+      "${fuchsia_sdk}/fidl/fuchsia.accessibility.virtualkeyboard:all",
       "${fuchsia_sdk}/fidl/fuchsia.auth:all",
       "${fuchsia_sdk}/fidl/fuchsia.auth.oldtokens:all",
       "${fuchsia_sdk}/fidl/fuchsia.bluetooth:all",

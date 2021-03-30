@@ -2,6 +2,7 @@
   "docs": [
     "fidl/fuchsia.accessibility.gesture/BUILD.gn",
     "fidl/fuchsia.accessibility.semantics/BUILD.gn",
+    "fidl/fuchsia.accessibility.virtualkeyboard/BUILD.gn",
     "fidl/fuchsia.auth.oldtokens/BUILD.gn",
     "fidl/fuchsia.auth/BUILD.gn",
     "fidl/fuchsia.bluetooth.a2dp/BUILD.gn",

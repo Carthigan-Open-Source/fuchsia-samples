@@ -1,0 +1,11 @@
+{
+  "deps": [
+    "fuchsia.ui.views"
+  ],
+  "name": "fuchsia.accessibility.virtualkeyboard",
+  "root": "fidl/fuchsia.accessibility.virtualkeyboard",
+  "sources": [
+    "fidl/fuchsia.accessibility.virtualkeyboard/virtual_keyboard.fidl"
+  ],
+  "type": "fidl_library"
+}

@@ -14,6 +14,7 @@ fuchsia_sdk_pkg("fidl_base") {
     "formatting.cc",
     "handle_close_many.cc",
     "include/lib/fidl/coding.h",
+    "include/lib/fidl/coding_unstable.h",
     "include/lib/fidl/internal.h",
     "include/lib/fidl/internal_callable_traits.h",
     "include/lib/fidl/trace.h",

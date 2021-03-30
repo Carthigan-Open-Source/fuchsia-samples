@@ -7,6 +7,7 @@
   "fidl_deps": [],
   "headers": [
     "pkg/fidl_base/include/lib/fidl/coding.h",
+    "pkg/fidl_base/include/lib/fidl/coding_unstable.h",
     "pkg/fidl_base/include/lib/fidl/txn_header.h",
     "pkg/fidl_base/include/lib/fidl/internal.h",
     "pkg/fidl_base/include/lib/fidl/internal_callable_traits.h",
