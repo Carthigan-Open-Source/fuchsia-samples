@@ -102,6 +102,7 @@
     "fidl/fuchsia.ui.input2/BUILD.gn",
     "fidl/fuchsia.ui.input3/BUILD.gn",
     "fidl/fuchsia.ui.lifecycle/BUILD.gn",
+    "fidl/fuchsia.ui.pointer.augment/BUILD.gn",
     "fidl/fuchsia.ui.pointer/BUILD.gn",
     "fidl/fuchsia.ui.pointerinjector/BUILD.gn",
     "fidl/fuchsia.ui.policy/BUILD.gn",

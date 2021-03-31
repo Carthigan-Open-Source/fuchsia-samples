@@ -129,6 +129,7 @@ template("fuchsia_sdk_test_fidl_targets") {
       "${fuchsia_sdk}/fidl/fuchsia.ui.input3:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.lifecycle:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.pointer:all",
+      "${fuchsia_sdk}/fidl/fuchsia.ui.pointer.augment:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.pointerinjector:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.policy:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.scenic:all",
