@@ -1,5 +1,7 @@
 {
-  "deps": [],
+  "deps": [
+    "fuchsia.wlan.ieee80211"
+  ],
   "name": "fuchsia.wlan.product.deprecatedclient",
   "root": "fidl/fuchsia.wlan.product.deprecatedclient",
   "sources": [

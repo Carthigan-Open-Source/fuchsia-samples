@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "3.20210331.2.1",
+  "id": "3.20210401.0.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -542,6 +542,10 @@
     },
     {
       "meta": "fidl/fuchsia.wlan.common/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.wlan.ieee80211/meta.json",
       "type": "fidl_library"
     },
     {

@@ -10,7 +10,7 @@ import("../../build/fidl_library.gni")
 fidl_library("fuchsia.wlan.product.deprecatedclient") {
   library_name = "deprecatedclient"
   namespace = "fuchsia.wlan.product"
-  public_deps = []
+  public_deps = [ "../fuchsia.wlan.ieee80211" ]
   sources = [ "wlan_deprecated_client.fidl" ]
 }
 

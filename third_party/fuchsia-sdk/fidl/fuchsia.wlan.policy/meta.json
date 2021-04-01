@@ -1,6 +1,7 @@
 {
   "deps": [
     "fuchsia.wlan.common",
+    "fuchsia.wlan.ieee80211",
     "zx"
   ],
   "name": "fuchsia.wlan.policy",
