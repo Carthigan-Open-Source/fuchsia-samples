@@ -27,7 +27,6 @@
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/object_coding.h",
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/string.h",
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/traits.h",
-    "pkg/fidl_cpp_base/include/lib/fidl/cpp/transition.h",
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/types.h",
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/vector.h",
     "pkg/fidl_cpp_base/include/lib/fidl/cpp/interface_handle.h",
