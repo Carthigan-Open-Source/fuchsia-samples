@@ -1,7 +1,7 @@
 {
   "binaries": {
     "arm64": {
-      "debug": ".build-id/f5/4d6c8341fb2564.debug",
+      "debug": ".build-id/c3/9873c6394d3801.debug",
       "dist": "arch/arm64/dist/libfdio.so",
       "dist_path": "lib/libfdio.so",
       "link": "arch/arm64/lib/libfdio.so"
