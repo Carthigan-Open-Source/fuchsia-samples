@@ -273,9 +273,9 @@
     },
     "x64": {
       "debug_libs": [
-        ".build-id/56/ca796a873800cc.debug",
-        ".build-id/c3/b228ab252da5d9.debug",
-        ".build-id/9b/2bc8f74910ec87.debug"
+        ".build-id/a7/374f6140495057.debug",
+        ".build-id/5d/1d30a8ca0861d7.debug",
+        ".build-id/31/41ef74cf2efd9a.debug"
       ],
       "dist_dir": "arch/x64/sysroot",
       "dist_libs": [
