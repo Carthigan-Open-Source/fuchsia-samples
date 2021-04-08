@@ -7,7 +7,7 @@
       "link": "arch/arm64/lib/libvulkan.so"
     },
     "x64": {
-      "debug": ".build-id/26/cef6996bb4d1e9.debug",
+      "debug": ".build-id/41/35ed3df865443e.debug",
       "dist": "arch/x64/dist/libvulkan.so",
       "dist_path": "lib/libvulkan.so",
       "link": "arch/x64/lib/libvulkan.so"
