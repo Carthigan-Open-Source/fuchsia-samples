@@ -99,7 +99,6 @@
     "fidl/fuchsia.ui.brightness/BUILD.gn",
     "fidl/fuchsia.ui.gfx/BUILD.gn",
     "fidl/fuchsia.ui.input/BUILD.gn",
-    "fidl/fuchsia.ui.input2/BUILD.gn",
     "fidl/fuchsia.ui.input3/BUILD.gn",
     "fidl/fuchsia.ui.lifecycle/BUILD.gn",
     "fidl/fuchsia.ui.pointer.augment/BUILD.gn",

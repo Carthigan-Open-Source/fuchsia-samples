@@ -1,7 +1,6 @@
 {
   "deps": [
     "fuchsia.input",
-    "fuchsia.ui.input2",
     "zx"
   ],
   "name": "fuchsia.input.report",

@@ -11,7 +11,6 @@ fidl_library("fuchsia.ui.input") {
   library_name = "input"
   namespace = "fuchsia.ui"
   public_deps = [
-    "../fuchsia.ui.input2",
     "../fuchsia.ui.input3",
     "../fuchsia.ui.views",
   ]
