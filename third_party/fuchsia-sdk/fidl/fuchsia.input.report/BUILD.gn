@@ -12,7 +12,6 @@ fidl_library("fuchsia.input.report") {
   namespace = "fuchsia.input"
   public_deps = [
     "../fuchsia.input",
-    "../fuchsia.ui.input2",
     "../zx",
   ]
   sources = [

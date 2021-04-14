@@ -125,7 +125,6 @@ template("fuchsia_sdk_test_fidl_targets") {
       "${fuchsia_sdk}/fidl/fuchsia.ui.brightness:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.gfx:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.input:all",
-      "${fuchsia_sdk}/fidl/fuchsia.ui.input2:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.input3:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.lifecycle:all",
       "${fuchsia_sdk}/fidl/fuchsia.ui.pointer:all",
