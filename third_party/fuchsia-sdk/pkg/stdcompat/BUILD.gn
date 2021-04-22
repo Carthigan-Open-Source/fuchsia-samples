@@ -9,10 +9,12 @@ import("../../build/fuchsia_sdk_pkg.gni")
 
 fuchsia_sdk_pkg("stdcompat") {
   sources = [
+    "include/lib/stdcompat/algorithm.h",
     "include/lib/stdcompat/array.h",
     "include/lib/stdcompat/bit.h",
     "include/lib/stdcompat/cstddef.h",
     "include/lib/stdcompat/functional.h",
+    "include/lib/stdcompat/internal/algorithm.h",
     "include/lib/stdcompat/internal/array.h",
     "include/lib/stdcompat/internal/bit.h",
     "include/lib/stdcompat/internal/constructors.h",
