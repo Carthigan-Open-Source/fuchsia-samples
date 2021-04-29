@@ -108,12 +108,6 @@ _ZX_SYSCALL_DECL(clock_get, zx_status_t, /* no attributes */, 2,
 _ZX_SYSCALL_DECL(clock_get_monotonic, zx_time_t, /* no attributes */, 0,
     (), (void))
 
-_ZX_SYSCALL_DECL(clock_adjust, zx_status_t, /* no attributes */, 3,
-    (handle, clock_id, offset), (
-    _ZX_SYSCALL_ANNO(use_handle("Fuchsia")) zx_handle_t handle,
-    zx_clock_t clock_id,
-    int64_t offset))
-
 _ZX_SYSCALL_DECL(clock_create, zx_status_t, /* no attributes */, 3,
     (options, args, out), (
     uint64_t options,
