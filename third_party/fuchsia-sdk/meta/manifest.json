@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "4.20210518.2.1",
+  "id": "4.20210519.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -758,6 +758,10 @@
     },
     {
       "meta": "tools/arm64/fidlc-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/arm64/fidlcat-meta.json",
       "type": "host_tool"
     },
     {
