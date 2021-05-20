@@ -1,20 +1,21 @@
 {
   "binaries": {
     "arm64": {
-      "debug": ".build-id/8c/3924628f5c3975.debug",
+      "debug": ".build-id/c5/088040c426170b.debug",
       "dist": "arch/arm64/dist/libvulkan.so",
       "dist_path": "lib/libvulkan.so",
       "link": "arch/arm64/lib/libvulkan.so"
     },
     "x64": {
-      "debug": ".build-id/17/da54491b51ffa3.debug",
+      "debug": ".build-id/92/cfd825f7fcdf2c.debug",
       "dist": "arch/x64/dist/libvulkan.so",
       "dist_path": "lib/libvulkan.so",
       "link": "arch/x64/lib/libvulkan.so"
     }
   },
   "deps": [
-    "fdio"
+    "fdio",
+    "trace-engine"
   ],
   "format": "shared",
   "headers": [],

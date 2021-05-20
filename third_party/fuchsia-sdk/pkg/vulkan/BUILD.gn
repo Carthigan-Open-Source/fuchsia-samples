@@ -10,7 +10,10 @@ import("../../build/fuchsia_sdk_pkg.gni")
 fuchsia_sdk_pkg("vulkan") {
   shared_libs = [ "vulkan" ]
 
-  deps = [ "../fdio" ]
+  deps = [
+    "../fdio",
+    "../trace-engine",
+  ]
   sources = []
   include_dirs = [ "include" ]
 }
