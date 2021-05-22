@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "4.20210521.1.1",
+  "id": "4.20210521.3.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -270,6 +270,10 @@
     },
     {
       "meta": "fidl/fuchsia.io2/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.kernel/meta.json",
       "type": "fidl_library"
     },
     {

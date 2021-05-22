@@ -84,6 +84,7 @@ ZBI_TOOL=""
 FVM_TOOL=""
 POINTING_DEVICE="mouse"
 BUILD=1
+EMU_ARGS=()
 
 # Propagate our TERM environment variable as a kernel command line
 # argument.  This is first so that an explicit -c TERM=foo argument
@@ -214,7 +215,8 @@ while [[ $# -ge 1 ]]; do
     EXPERIMENT_ARM64=true
     ;;
   *)
-    break
+    EMU_ARGS+=("$1")
+    ;;
   esac
   shift
 done
@@ -548,6 +550,14 @@ CMDLINE+="kernel.entropy-mixin=$(head -c 32 /dev/urandom | shasum -a 256 | awk '
 # Don't 'reboot' the emulator if the kernel crashes
 CMDLINE+="kernel.halt-on-panic=true "
 
+# TODO(fxbug.dev/74233): FEMU using HVF accelerator may encounter a race
+# condition between VCPU threads which could cause emulator to crash if page
+# table eviction is enabled; As a workaround, we disable page table eviction if
+# we are using HVF.
+if [[ "$ACCEL" == "hvf" ]]; then
+  CMDLINE+="kernel.page-scanner.page-table-eviction-policy=never "
+fi
+
 # Finally, append any values received via option. We save them for last so that
 # they can override others since "last value wins".
 CMDLINE+=$OPT_CMDLINE
@@ -556,4 +566,4 @@ CMDLINE+=$OPT_CMDLINE
 set -x
 "${AEMU_DIR}/${AEMU}" "${OPTIONS[@]}" -fuchsia \
      -kernel "${KERNEL_IMAGE}" \
-     -initrd "$KERNEL_ZBI" "${ARGS[@]}" -append "$CMDLINE" "$@"
+     -initrd "$KERNEL_ZBI" "${ARGS[@]}" -append "$CMDLINE" "${EMU_ARGS[@]}"

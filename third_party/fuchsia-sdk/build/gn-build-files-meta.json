@@ -49,6 +49,7 @@
     "fidl/fuchsia.intl/BUILD.gn",
     "fidl/fuchsia.io/BUILD.gn",
     "fidl/fuchsia.io2/BUILD.gn",
+    "fidl/fuchsia.kernel/BUILD.gn",
     "fidl/fuchsia.ldsvc/BUILD.gn",
     "fidl/fuchsia.legacymetrics/BUILD.gn",
     "fidl/fuchsia.location.namedplace/BUILD.gn",
