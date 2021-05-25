@@ -100,6 +100,11 @@ _ZX_SYSCALL_DECL(channel_call_etc, zx_status_t, /* no attributes */, 6,
     uint32_t* actual_bytes,
     uint32_t* actual_handles))
 
+_ZX_SYSCALL_DECL(clock_get, zx_status_t, /* no attributes */, 2,
+    (clock_id, out), (
+    zx_clock_t clock_id,
+    zx_time_t* out))
+
 _ZX_SYSCALL_DECL(clock_get_monotonic, zx_time_t, /* no attributes */, 0,
     (), (void))
 
