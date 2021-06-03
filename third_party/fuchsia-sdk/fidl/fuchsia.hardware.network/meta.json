@@ -10,6 +10,7 @@
     "fidl/fuchsia.hardware.network/frames.fidl",
     "fidl/fuchsia.hardware.network/instance.fidl",
     "fidl/fuchsia.hardware.network/mac.fidl",
+    "fidl/fuchsia.hardware.network/port.fidl",
     "fidl/fuchsia.hardware.network/session.fidl"
   ],
   "type": "fidl_library"
