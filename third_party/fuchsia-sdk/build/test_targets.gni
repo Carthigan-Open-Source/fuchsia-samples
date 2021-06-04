@@ -35,6 +35,7 @@ template("fuchsia_sdk_test_fidl_targets") {
       "${fuchsia_sdk}/fidl/fuchsia.bluetooth.a2dp:all",
       "${fuchsia_sdk}/fidl/fuchsia.bluetooth.control:all",
       "${fuchsia_sdk}/fidl/fuchsia.bluetooth.gatt:all",
+      "${fuchsia_sdk}/fidl/fuchsia.bluetooth.gatt2:all",
       "${fuchsia_sdk}/fidl/fuchsia.bluetooth.le:all",
       "${fuchsia_sdk}/fidl/fuchsia.bluetooth.sys:all",
       "${fuchsia_sdk}/fidl/fuchsia.buildinfo:all",

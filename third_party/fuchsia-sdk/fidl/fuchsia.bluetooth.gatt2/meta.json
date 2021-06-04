@@ -1,0 +1,13 @@
+{
+  "deps": [
+    "fuchsia.bluetooth"
+  ],
+  "name": "fuchsia.bluetooth.gatt2",
+  "root": "fidl/fuchsia.bluetooth.gatt2",
+  "sources": [
+    "fidl/fuchsia.bluetooth.gatt2/client.fidl",
+    "fidl/fuchsia.bluetooth.gatt2/constants.fidl",
+    "fidl/fuchsia.bluetooth.gatt2/types.fidl"
+  ],
+  "type": "fidl_library"
+}
