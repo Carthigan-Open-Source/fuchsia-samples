@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "4.20210607.2.1",
+  "id": "4.20210608.0.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -110,6 +110,10 @@
     },
     {
       "meta": "fidl/fuchsia.bluetooth.gatt2/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.bluetooth.hfp/meta.json",
       "type": "fidl_library"
     },
     {

@@ -9,6 +9,7 @@
     "fidl/fuchsia.bluetooth.control/BUILD.gn",
     "fidl/fuchsia.bluetooth.gatt/BUILD.gn",
     "fidl/fuchsia.bluetooth.gatt2/BUILD.gn",
+    "fidl/fuchsia.bluetooth.hfp/BUILD.gn",
     "fidl/fuchsia.bluetooth.le/BUILD.gn",
     "fidl/fuchsia.bluetooth.sys/BUILD.gn",
     "fidl/fuchsia.bluetooth/BUILD.gn",
