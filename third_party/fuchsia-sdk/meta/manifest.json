@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "5.20210614.2.1",
+  "id": "5.20210615.0.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -737,6 +737,10 @@
       "type": "documentation"
     },
     {
+      "meta": "tools/arm64/bindc-meta.json",
+      "type": "host_tool"
+    },
+    {
       "meta": "tools/arm64/blobfs-compression-meta.json",
       "type": "host_tool"
     },
@@ -778,6 +782,14 @@
     },
     {
       "meta": "tools/arm64/fidlgen-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/arm64/fidlgen_banjo-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/arm64/fidlgen_llcpp_experimental_driver_only_toolchain-meta.json",
       "type": "host_tool"
     },
     {
@@ -901,6 +913,10 @@
       "type": "host_tool"
     },
     {
+      "meta": "tools/x64/bindc-meta.json",
+      "type": "host_tool"
+    },
+    {
       "meta": "tools/x64/blobfs-compression-meta.json",
       "type": "host_tool"
     },
@@ -942,6 +958,14 @@
     },
     {
       "meta": "tools/x64/fidlgen-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/fidlgen_banjo-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/fidlgen_llcpp_experimental_driver_only_toolchain-meta.json",
       "type": "host_tool"
     },
     {
