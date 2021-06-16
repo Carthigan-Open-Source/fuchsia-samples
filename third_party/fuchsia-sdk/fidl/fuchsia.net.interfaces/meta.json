@@ -2,7 +2,8 @@
   "deps": [
     "fuchsia.hardware.network",
     "fuchsia.net",
-    "fuchsia.posix.socket"
+    "fuchsia.posix.socket",
+    "zx"
   ],
   "name": "fuchsia.net.interfaces",
   "root": "fidl/fuchsia.net.interfaces",

@@ -14,6 +14,7 @@ fidl_library("fuchsia.net.interfaces") {
     "../fuchsia.hardware.network",
     "../fuchsia.net",
     "../fuchsia.posix.socket",
+    "../zx",
   ]
   sources = [ "interfaces.fidl" ]
 }
