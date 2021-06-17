@@ -13,8 +13,8 @@ fidl_library("fuchsia.ui.scenic") {
   public_deps = [
     "../fuchsia.images",
     "../fuchsia.mem",
-    "../fuchsia.scenic.scheduling",
     "../fuchsia.sysmem",
+    "../fuchsia.ui.composition",
     "../fuchsia.ui.gfx",
     "../fuchsia.ui.input",
     "../fuchsia.ui.pointer",

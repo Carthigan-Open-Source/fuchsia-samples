@@ -1,0 +1,13 @@
+{
+  "deps": [
+    "fuchsia.sysmem",
+    "zx"
+  ],
+  "name": "fuchsia.ui.composition",
+  "root": "fidl/fuchsia.ui.composition",
+  "sources": [
+    "fidl/fuchsia.ui.composition/allocator.fidl",
+    "fidl/fuchsia.ui.composition/prediction_info.fidl"
+  ],
+  "type": "fidl_library"
+}

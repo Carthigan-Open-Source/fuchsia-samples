@@ -13,7 +13,7 @@ fidl_library("fuchsia.ui.gfx") {
   public_deps = [
     "../fuchsia.images",
     "../fuchsia.mem",
-    "../fuchsia.scenic.allocation",
+    "../fuchsia.ui.composition",
     "../fuchsia.ui.views",
     "../zx",
   ]
