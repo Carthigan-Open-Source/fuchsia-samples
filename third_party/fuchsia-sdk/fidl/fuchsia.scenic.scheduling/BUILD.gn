@@ -7,19 +7,13 @@
 
 import("../../build/fidl_library.gni")
 
-fidl_library("fuchsia.ui.composition") {
-  library_name = "composition"
-  namespace = "fuchsia.ui"
-  public_deps = [
-    "../fuchsia.sysmem",
-    "../zx",
-  ]
-  sources = [
-    "allocator.fidl",
-    "prediction_info.fidl",
-  ]
+fidl_library("fuchsia.scenic.scheduling") {
+  library_name = "scheduling"
+  namespace = "fuchsia.scenic"
+  public_deps = [ "../zx" ]
+  sources = [ "prediction_info.fidl" ]
 }
 
 group("all") {
-  deps = [ ":fuchsia.ui.composition" ]
+  deps = [ ":fuchsia.scenic.scheduling" ]
 }

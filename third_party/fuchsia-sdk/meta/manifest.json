@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "5.20210618.2.1",
+  "id": "5.20210619.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -425,6 +425,14 @@
       "type": "fidl_library"
     },
     {
+      "meta": "fidl/fuchsia.scenic.allocation/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.scenic.scheduling/meta.json",
+      "type": "fidl_library"
+    },
+    {
       "meta": "fidl/fuchsia.settings.policy/meta.json",
       "type": "fidl_library"
     },
@@ -466,10 +474,6 @@
     },
     {
       "meta": "fidl/fuchsia.ui.brightness/meta.json",
-      "type": "fidl_library"
-    },
-    {
-      "meta": "fidl/fuchsia.ui.composition/meta.json",
       "type": "fidl_library"
     },
     {
