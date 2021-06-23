@@ -15,7 +15,7 @@
     "meta/schemas/loadable_module.json",
     "meta/schemas/manifest.json",
     "meta/schemas/physical_device.json",
-    "meta/schemas/product_bundle.json",
+    "meta/schemas/product_bundle-02.json",
     "meta/schemas/sysroot.json"
   ],
   "name": "metadata_schemas",
