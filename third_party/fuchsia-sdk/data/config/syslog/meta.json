@@ -1,0 +1,8 @@
+{
+  "data": [
+    "pkg/syslog/client.shard.cml",
+    "pkg/syslog/client.shard.cmx"
+  ],
+  "name": "syslog",
+  "type": "component_manifest"
+}
