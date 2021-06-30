@@ -1,0 +1,9 @@
+{
+  "deps": [],
+  "name": "fuchsia.thermal",
+  "root": "fidl/fuchsia.thermal",
+  "sources": [
+    "fidl/fuchsia.thermal/thermal.fidl"
+  ],
+  "type": "fidl_library"
+}

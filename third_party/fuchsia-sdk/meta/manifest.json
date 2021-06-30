@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "5.20210629.3.1",
+  "id": "5.20210630.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -413,6 +413,10 @@
       "type": "fidl_library"
     },
     {
+      "meta": "fidl/fuchsia.power.profile/meta.json",
+      "type": "fidl_library"
+    },
+    {
       "meta": "fidl/fuchsia.process/meta.json",
       "type": "fidl_library"
     },
@@ -454,6 +458,10 @@
     },
     {
       "meta": "fidl/fuchsia.sysmem/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.thermal/meta.json",
       "type": "fidl_library"
     },
     {

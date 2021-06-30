@@ -4,6 +4,7 @@
     "fuchsia.data",
     "fuchsia.diagnostics.types",
     "fuchsia.io",
+    "fuchsia.process",
     "fuchsia.url"
   ],
   "name": "fuchsia.component.runner",

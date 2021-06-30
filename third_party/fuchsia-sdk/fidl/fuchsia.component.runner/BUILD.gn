@@ -15,6 +15,7 @@ fidl_library("fuchsia.component.runner") {
     "../fuchsia.data",
     "../fuchsia.diagnostics.types",
     "../fuchsia.io",
+    "../fuchsia.process",
     "../fuchsia.url",
   ]
   sources = [ "component_runner.fidl" ]
