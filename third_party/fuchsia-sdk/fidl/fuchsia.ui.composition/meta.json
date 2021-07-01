@@ -1,0 +1,15 @@
+{
+  "deps": [
+    "fuchsia.math",
+    "fuchsia.scenic.scheduling",
+    "fuchsia.sysmem",
+    "zx"
+  ],
+  "name": "fuchsia.ui.composition",
+  "root": "fidl/fuchsia.ui.composition",
+  "sources": [
+    "fidl/fuchsia.ui.composition/allocator.fidl",
+    "fidl/fuchsia.ui.composition/flatland.fidl"
+  ],
+  "type": "fidl_library"
+}

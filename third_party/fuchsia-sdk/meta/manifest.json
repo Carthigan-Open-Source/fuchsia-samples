@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "5.20210630.4.1",
+  "id": "5.20210701.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -98,10 +98,6 @@
     },
     {
       "meta": "fidl/fuchsia.bluetooth.a2dp/meta.json",
-      "type": "fidl_library"
-    },
-    {
-      "meta": "fidl/fuchsia.bluetooth.control/meta.json",
       "type": "fidl_library"
     },
     {
@@ -429,10 +425,6 @@
       "type": "fidl_library"
     },
     {
-      "meta": "fidl/fuchsia.scenic.allocation/meta.json",
-      "type": "fidl_library"
-    },
-    {
       "meta": "fidl/fuchsia.scenic.scheduling/meta.json",
       "type": "fidl_library"
     },
@@ -482,6 +474,10 @@
     },
     {
       "meta": "fidl/fuchsia.ui.brightness/meta.json",
+      "type": "fidl_library"
+    },
+    {
+      "meta": "fidl/fuchsia.ui.composition/meta.json",
       "type": "fidl_library"
     },
     {
