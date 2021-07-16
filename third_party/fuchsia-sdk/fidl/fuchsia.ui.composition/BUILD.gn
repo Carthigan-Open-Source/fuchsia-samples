@@ -19,7 +19,6 @@ fidl_library("fuchsia.ui.composition") {
   sources = [
     "allocator.fidl",
     "flatland.fidl",
-    "screenshot.fidl",
   ]
 }
 

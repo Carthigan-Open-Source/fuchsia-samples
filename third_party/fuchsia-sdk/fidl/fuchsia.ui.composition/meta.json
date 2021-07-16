@@ -9,8 +9,7 @@
   "root": "fidl/fuchsia.ui.composition",
   "sources": [
     "fidl/fuchsia.ui.composition/allocator.fidl",
-    "fidl/fuchsia.ui.composition/flatland.fidl",
-    "fidl/fuchsia.ui.composition/screenshot.fidl"
+    "fidl/fuchsia.ui.composition/flatland.fidl"
   ],
   "type": "fidl_library"
 }
