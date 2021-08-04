@@ -50,34 +50,34 @@ class Rot13ServerAppTest : public gtest::TestLoopFixture {
 // Check A and Z are rotated correctly.
 TEST_F(Rot13ServerAppTest, Encrypt_EdgeCases) {
   Rot13Ptr rot13_ = rot13();
-  ::fidl::StringPtr message = "bogus";
-  ::fidl::StringPtr resp = "bogus";
+  std::string message = "bogus";
+  std::string resp = "bogus";
   rot13_->Encrypt("aa is AA not ZZ zz!",
-                  [&](::fidl::StringPtr retval) { message = retval; });
+                  [&](std::string retval) { message = retval; });
   rot13_->Encrypt("nn vf NN abg MM mm!",
-                  [&](::fidl::StringPtr retval) { resp = retval; });
+                  [&](std::string retval) { resp = retval; });
   RunLoopUntilIdle();
-  EXPECT_STREQ("nn vf NN abg MM mm!", message->data());
-  EXPECT_STREQ("aa is AA not ZZ zz!", resp->data());
+  EXPECT_STREQ("nn vf NN abg MM mm!", message->c_str());
+  EXPECT_STREQ("aa is AA not ZZ zz!", resp->c_str());
 }
 
 // Answer "Hello World" with "Uryyb Jbeyq"
 TEST_F(Rot13ServerAppTest, Encrypt_HelloWorld) {
   Rot13Ptr rot13_ = rot13();
-  ::fidl::StringPtr message = "bogus";
+  std::string message = "bogus";
   rot13_->Encrypt("Hello World!",
-                  [&](::fidl::StringPtr retval) { message = retval; });
+                  [&](std::string retval) { message = retval; });
   RunLoopUntilIdle();
-  EXPECT_STREQ("Uryyb Jbeyq!", message->data());
+  EXPECT_STREQ("Uryyb Jbeyq!", message->c_str());
 }
 
 // Answer "" with ""
 TEST_F(Rot13ServerAppTest, Encrypt_Empty) {
   Rot13Ptr rot13_ = rot13();
-  fidl::StringPtr message = "bogus";
-  rot13_->Encrypt("", [&](::fidl::StringPtr retval) { message = retval; });
+  std::string message = "bogus";
+  rot13_->Encrypt("", [&](std::string retval) { message = retval; });
   RunLoopUntilIdle();
-  EXPECT_STREQ("", message->data());
+  EXPECT_STREQ("", message->c_str());
 }
 
 TEST_F(Rot13ServerAppTest, Checksum_Empty) {

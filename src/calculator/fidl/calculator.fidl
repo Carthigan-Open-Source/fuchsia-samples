@@ -10,12 +10,12 @@
 library fuchsia.examples.calculator;
 
 /// An operation that generates a result for a single input value.
-enum UnaryOp {
+type UnaryOp = strict enum {
     NEGATION = 0;
 };
 
 /// An operation that generates a result for two input values.
-enum BinaryOp {
+type BinaryOp = strict enum {
     ADDITION = 0;
     SUBTRACTION = 1;
     MULTIPLICATION = 2;
@@ -23,26 +23,26 @@ enum BinaryOp {
 };
 
 /// The result of a failed operation.
-struct Error {
-    string:200? message;
+type Error = struct {
+    message string:200;
 };
 
 // [START union]
 /// The result of an operation. A result is either a single number or an
 /// [Error] value.
-union Result {
-    1: float64 number;
+type Result = union {
+    1: number float64;
     2: reserved;
-    3: Error error;
+    3: error Error;
 };
 // [END union]
 
 /// A calculator that can perform mathematical operations.
-[Discoverable]
+@discoverable
 protocol Calculator {
     /// Performs the requested operation on a single value and returns the result.
-    DoUnaryOp(UnaryOp operation, float64 a) -> (Result result);
+    DoUnaryOp(struct { operation UnaryOp; a float64; }) -> (struct { result Result; });
 
     /// Performs the requested operation on two values and returns the result.
-    DoBinaryOp(BinaryOp operation, float64 a, float64 b) -> (Result result);
+    DoBinaryOp(struct { operation BinaryOp; a float64; b float64; }) -> (struct { result Result; });
 };

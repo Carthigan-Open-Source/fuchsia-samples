@@ -16,8 +16,8 @@ class Rot13ServerApp : public fuchsia::examples::rot13::Rot13
 public:
   explicit Rot13ServerApp();
   ~Rot13ServerApp() override;
-  void Encrypt(::fidl::StringPtr value, EncryptCallback callback) override;
-  void Checksum(::fidl::StringPtr value, ChecksumCallback callback) override;
+  void Encrypt(std::string value, EncryptCallback callback) override;
+  void Checksum(std::string value, ChecksumCallback callback) override;
 
 protected:
   Rot13ServerApp(std::unique_ptr<sys::ComponentContext> context);

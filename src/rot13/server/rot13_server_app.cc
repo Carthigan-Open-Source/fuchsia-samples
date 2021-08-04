@@ -20,15 +20,15 @@ Rot13ServerApp::Rot13ServerApp(std::unique_ptr<sys::ComponentContext> context)
 Rot13ServerApp::~Rot13ServerApp() {}
 
 void Rot13ServerApp::Encrypt(
-    ::fidl::StringPtr value,
+    std::string value,
     fuchsia::examples::rot13::Rot13::EncryptCallback callback) {
-  std::string encrypted = DoRot13(value->data());
+  std::string encrypted = DoRot13(value.c_str());
   callback(encrypted);
 }
 void Rot13ServerApp::Checksum(
-    ::fidl::StringPtr value,
+    std::string  value,
     fuchsia::examples::rot13::Rot13::ChecksumCallback callback) {
-  uint32_t cksum = DoChecksum(value->data());
+  uint32_t cksum = DoChecksum(value.c_str());
   callback(cksum);
 }
 

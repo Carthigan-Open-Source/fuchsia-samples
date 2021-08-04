@@ -41,10 +41,10 @@ int main(int argc, const char **argv) {
     checksum = value;
   });
 
-  app.rot13()->Encrypt(msg, [&app, &rotated](fidl::StringPtr value1) {
-    printf("Rotated message is %s\n", value1->data());
+  app.rot13()->Encrypt(msg, [&app, &rotated](std::string value1) {
+    printf("Rotated message is %s\n", value1.c_str());
     app.rot13()->Encrypt(value1,
-                         [&rotated](fidl::StringPtr value2) { rotated = value2.value_or(""); });
+                         [&rotated](std::string value2) { rotated = value2; });
   });
 
   int ret = ZX_OK;
