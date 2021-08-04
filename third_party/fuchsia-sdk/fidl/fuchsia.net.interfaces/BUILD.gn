@@ -13,7 +13,6 @@ fidl_library("fuchsia.net.interfaces") {
   public_deps = [
     "../fuchsia.hardware.network",
     "../fuchsia.net",
-    "../fuchsia.posix.socket",
     "../zx",
   ]
   sources = [ "interfaces.fidl" ]

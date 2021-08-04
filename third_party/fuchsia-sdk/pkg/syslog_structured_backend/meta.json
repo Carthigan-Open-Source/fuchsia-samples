@@ -1,0 +1,25 @@
+{
+  "banjo_deps": [],
+  "deps": [
+    "async-cpp",
+    "async-loop-cpp",
+    "fdio",
+    "stdcompat",
+    "sync",
+    "zx"
+  ],
+  "fidl_deps": [
+    "fuchsia.logger"
+  ],
+  "headers": [
+    "pkg/syslog_structured_backend/include/lib/syslog/structured_backend/cpp/fuchsia_syslog.h",
+    "pkg/syslog_structured_backend/include/lib/syslog/structured_backend/fuchsia_syslog.h"
+  ],
+  "include_dir": "pkg/syslog_structured_backend/include",
+  "name": "syslog_structured_backend",
+  "root": "pkg/syslog_structured_backend",
+  "sources": [
+    "pkg/syslog_structured_backend/fuchsia_syslog.cc"
+  ],
+  "type": "cc_source_library"
+}

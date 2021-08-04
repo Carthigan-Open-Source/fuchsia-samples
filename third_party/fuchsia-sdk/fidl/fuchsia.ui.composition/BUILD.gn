@@ -14,11 +14,14 @@ fidl_library("fuchsia.ui.composition") {
     "../fuchsia.math",
     "../fuchsia.scenic.scheduling",
     "../fuchsia.sysmem",
+    "../fuchsia.ui.pointer",
+    "../fuchsia.ui.views",
     "../zx",
   ]
   sources = [
     "allocator.fidl",
     "flatland.fidl",
+    "screenshot.fidl",
   ]
 }
 

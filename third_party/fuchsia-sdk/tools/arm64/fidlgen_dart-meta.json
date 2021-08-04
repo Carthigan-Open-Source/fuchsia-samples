@@ -1,0 +1,9 @@
+{
+  "files": [
+    "tools/arm64/fidlgen_dart"
+  ],
+  "name": "fidlgen_dart",
+  "root": "tools",
+  "target_files": {},
+  "type": "host_tool"
+}

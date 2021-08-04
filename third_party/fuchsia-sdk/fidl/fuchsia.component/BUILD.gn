@@ -12,6 +12,7 @@ fidl_library("fuchsia.component") {
   namespace = "fuchsia"
   public_deps = []
   sources = [
+    "binder.fidl",
     "constants.fidl",
     "error.fidl",
     "types.fidl",

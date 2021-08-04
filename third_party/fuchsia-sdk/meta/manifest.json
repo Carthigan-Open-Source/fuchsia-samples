@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "5.20210717.1.1",
+  "id": "6.20210804.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -401,14 +401,6 @@
       "type": "fidl_library"
     },
     {
-      "meta": "fidl/fuchsia.posix.socket/meta.json",
-      "type": "fidl_library"
-    },
-    {
-      "meta": "fidl/fuchsia.posix/meta.json",
-      "type": "fidl_library"
-    },
-    {
       "meta": "fidl/fuchsia.power.profile/meta.json",
       "type": "fidl_library"
     },
@@ -709,6 +701,10 @@
       "type": "data"
     },
     {
+      "meta": "pkg/syslog_structured_backend/meta.json",
+      "type": "cc_source_library"
+    },
+    {
       "meta": "pkg/sysroot/meta.json",
       "type": "sysroot"
     },
@@ -794,6 +790,10 @@
     },
     {
       "meta": "tools/arm64/fidlgen_banjo-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/arm64/fidlgen_dart-meta.json",
       "type": "host_tool"
     },
     {
@@ -970,6 +970,10 @@
     },
     {
       "meta": "tools/x64/fidlgen_banjo-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/fidlgen_dart-meta.json",
       "type": "host_tool"
     },
     {

@@ -2,6 +2,7 @@
   "deps": [
     "fuchsia.intl",
     "fuchsia.sys",
+    "fuchsia.ui.composition",
     "fuchsia.ui.views",
     "zx"
   ],

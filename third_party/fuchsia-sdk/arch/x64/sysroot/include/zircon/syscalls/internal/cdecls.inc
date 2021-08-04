@@ -771,6 +771,12 @@ _ZX_SYSCALL_DECL(socket_shutdown, zx_status_t, /* no attributes */, 2,
     _ZX_SYSCALL_ANNO(use_handle("Fuchsia")) zx_handle_t handle,
     uint32_t options))
 
+_ZX_SYSCALL_DECL(socket_set_disposition, zx_status_t, /* no attributes */, 3,
+    (handle, disposition, disposition_peer), (
+    _ZX_SYSCALL_ANNO(use_handle("Fuchsia")) zx_handle_t handle,
+    uint32_t disposition,
+    uint32_t disposition_peer))
+
 _ZX_SYSCALL_DECL(stream_create, zx_status_t, /* no attributes */, 4,
     (options, vmo, seek, out_stream), (
     uint32_t options,
