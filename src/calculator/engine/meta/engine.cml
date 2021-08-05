@@ -1,0 +1,31 @@
+// Copyright 2021 The Fuchsia Authors. All rights reserved.
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE file.
+{
+    include: [
+        "syslog/client.shard.cml",
+        "syslog/elf_stdio.shard.cml",
+    ],
+
+    // Information about the program to run.
+    program: {
+        // Use the built-in ELF runner to run native binaries.
+        runner: "elf",
+
+        // The binary to run for this component.
+        binary: "engine_bin",
+    },
+
+    // Capabilities provided by this component
+    capabilities: [
+        {
+            protocol: [ "fuchsia.examples.calculator.Calculator" ],
+        },
+    ],
+    expose: [
+        {
+            protocol: "fuchsia.examples.calculator.Calculator",
+            from: "self",
+        },
+    ],
+}

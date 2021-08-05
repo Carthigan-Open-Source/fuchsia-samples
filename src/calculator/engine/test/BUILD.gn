@@ -24,17 +24,3 @@ test("engine_host_unit_test") {
     "//third_party/googletest:gtest_main",
   ]
 }
-
-# An executable containing test cases that can be run on a Fuchsia device.
-executable("engine_device_unit_test_bin") {
-  testonly = true
-
-  sources = [
-    "engine_device_unit_test.cc",
-  ]
-
-  deps = [
-    "//src/calculator/engine:driver",
-    "//third_party/googletest:gtest_main",
-  ]
-}

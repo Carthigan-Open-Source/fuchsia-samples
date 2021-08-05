@@ -1,6 +1,9 @@
 {
+    "include": [
+        "syslog/client.shard.cmx"
+    ],
     "program": {
-        "binary": "bouncing_ball_bin"
+        "binary": "bouncing_ball"
     },
     "sandbox": {
         "services": [

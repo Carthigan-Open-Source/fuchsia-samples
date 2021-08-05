@@ -5,10 +5,10 @@
 import("//third_party/fuchsia-sdk/build/component.gni")
 import("//third_party/fuchsia-sdk/build/package.gni")
 
-executable("bouncing_ball_bin") {
-  sources = [
-    "main.cc",
-  ]
+executable("bin") {
+  output_name = "bouncing_ball"
+
+  sources = [ "main.cc" ]
 
   deps = [
     "//third_party/fuchsia-sdk/fidl/fuchsia.ui.app",
@@ -23,7 +23,7 @@ fuchsia_component("bouncing_ball_cmx") {
   manifest = "meta/bouncing_ball.cmx"
 
   data_deps = [
-    ":bouncing_ball_bin",
+    ":bin",
   ]
 }
 

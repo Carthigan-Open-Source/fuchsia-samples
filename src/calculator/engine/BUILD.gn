@@ -56,8 +56,8 @@ executable("engine_bin") {
 
 # A Fuchsia component. This contains the executable that runs and a manifest
 # that provides metadata about how the component should work.
-fuchsia_component("engine_cmx") {
-  manifest = "meta/engine.cmx"
+fuchsia_component("component") {
+  manifest = "meta/engine.cml"
 
   data_deps = [
     ":engine_bin",
@@ -70,6 +70,6 @@ fuchsia_package("engine") {
   package_name = "calculator_engine"
 
   deps = [
-    ":engine_cmx",
+    ":component",
   ]
 }

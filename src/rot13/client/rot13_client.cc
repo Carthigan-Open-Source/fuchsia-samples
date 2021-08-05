@@ -14,22 +14,19 @@
 
 int main(int argc, const char **argv) {
   std::string msg = "hello world";
-  std::string server_url = "fuchsia-pkg://fuchsia.com/rot13_server#meta/rot13_server.cmx";
 
   for (int i = 1; i < argc - 1; ++i) {
-    if (!strcmp("--server", argv[i])) {
-      server_url = argv[++i];
-    } else if (!strcmp("-m", argv[i])) {
+    if (!strcmp("-m", argv[i])) {
       msg = argv[++i];
     }
   }
   async::Loop loop(&kAsyncLoopConfigAttachToCurrentThread);
 
   rot13::Rot13ClientApp app;
-  app.Start(server_url);
+  app.Start();
 
   app.rot13().set_error_handler([&loop](zx_status_t status) {
-    fprintf(stderr, "Echo server closed connection: %d\n", status);
+    fprintf(stderr, "ROT13 server closed connection: %d\n", status);
     loop.Quit();
   });
 

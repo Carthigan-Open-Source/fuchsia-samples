@@ -16,11 +16,9 @@ if (is_fuchsia) {
     ]
     sources = [
       "${target_gen_dir}/src/bouncing_ball/bouncing_ball/bouncing_ball.far",
-      "${target_gen_dir}/src/calculator/cli/calculator_cli/calculator_cli.far",
-      "${target_gen_dir}/src/calculator/engine/calculator_engine/calculator_engine.far",
+      "${target_gen_dir}/src/calculator/calculator-example/calculator-example.far",
       "${target_gen_dir}/src/hello_world/hello_world/hello_world.far",
-      "${target_gen_dir}/src/rot13/client/rot13_client/rot13_client.far",
-      "${target_gen_dir}/src/rot13/server/rot13_server/rot13_server.far",
+      "${target_gen_dir}/src/rot13/rot13-example/rot13-example.far",
     ]
     outputs = [ "${root_out_dir}/{{source_file_part}}" ]
   }

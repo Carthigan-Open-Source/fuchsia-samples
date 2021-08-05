@@ -6,7 +6,7 @@ import("//third_party/fuchsia-sdk/build/component.gni")
 import("//third_party/fuchsia-sdk/build/package.gni")
 
 # A FIDL client that can connect to a Calculator engine.
-source_set("client") {
+source_set("client_lib") {
   sources = [
     "client.cc",
     "client.h",
@@ -23,13 +23,13 @@ source_set("client") {
 }
 
 # The binary that executes when the component is launched.
-executable("cli_bin") {
+executable("client_bin") {
   sources = [
     "main.cc",
   ]
 
   deps = [
-    ":client",
+    ":client_lib",
     "//src/calculator/fidl:fuchsia.examples.calculator",
     "//third_party/fuchsia-sdk/pkg/async-loop-cpp",
     "//third_party/fuchsia-sdk/pkg/async-loop-default",
@@ -38,19 +38,19 @@ executable("cli_bin") {
 
 # A Fuchsia component. This contains the executable that runs and a manifest
 # that provides metadata about how the component should work.
-fuchsia_component("cli_cmx") {
-  manifest = "meta/cli.cmx"
+fuchsia_component("component") {
+  manifest = "meta/client.cml"
   data_deps = [
-    ":cli_bin",
+    ":client_bin",
   ]
 }
 
 # The complete Fuchsia package containing all the pieces needed for the client
 # to run.
-fuchsia_package("cli") {
-  package_name = "calculator_cli"
+fuchsia_package("client") {
+  package_name = "calculator_client"
 
   deps = [
-    ":cli_cmx",
+    ":component",
   ]
 }

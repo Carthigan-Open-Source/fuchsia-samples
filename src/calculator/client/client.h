@@ -11,9 +11,6 @@
 
 namespace calculator_cli {
 
-const std::string kServerUrl =
-    "fuchsia-pkg://fuchsia.com/calculator_engine#meta/calculator_engine.cmx";
-
 /// Performs binary operations. The calculator connects to a calculator engine
 /// over FIDL, performs the operation as a one-shot, and exits.
 class CalculatorClient {
@@ -23,7 +20,7 @@ class CalculatorClient {
 
   fuchsia::examples::calculator::CalculatorPtr &calculator() { return calculator_; }
 
-  void Start(std::string kServerUrl);
+  void Start();
 
  private:
   CalculatorClient(const CalculatorClient &) = delete;

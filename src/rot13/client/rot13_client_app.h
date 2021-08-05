@@ -17,7 +17,7 @@ class Rot13ClientApp {
   ~Rot13ClientApp();
   fuchsia::examples::rot13::Rot13Ptr &rot13() { return rot13_; }
 
-  void Start(std::string server_url);
+  void Start();
 
  private:
   Rot13ClientApp(const Rot13ClientApp &) = delete;

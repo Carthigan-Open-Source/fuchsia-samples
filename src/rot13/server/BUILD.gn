@@ -49,21 +49,6 @@ test("rot13_unittests") {
   ]
 }
 
-if (defined(test_package)) {
-  test_package("rot13_server_tests") {
-    deps = [
-      ":rot13_server_unittests",
-    ]
-
-    tests = [
-      {
-        name = "rot13_server_unittests"
-        environments = basic_envs
-      },
-    ]
-  }
-}
-
 # Server targets
 executable("rot13_server_bin") {
   sources = [
@@ -77,14 +62,15 @@ executable("rot13_server_bin") {
   ]
 }
 
-fuchsia_component("server") {
-  manifest = "meta/rot13_server.cmx"
+fuchsia_component("server_component") {
+  manifest = "meta/rot13_server.cml"
   data_deps = [
     ":rot13_server_bin",
   ]
 }
+
 fuchsia_package("rot13_server") {
   deps = [
-    ":server",
+    ":server_component",
   ]
 }

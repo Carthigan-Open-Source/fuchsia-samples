@@ -20,8 +20,8 @@ executable("rot13_client_bin") {
   ]
 }
 
-fuchsia_component("client") {
-  manifest = "meta/rot13_client.cmx"
+fuchsia_component("client_component") {
+  manifest = "meta/rot13_client.cml"
   data_deps = [
     ":rot13_client_bin",
   ]
@@ -29,6 +29,6 @@ fuchsia_component("client") {
 
 fuchsia_package("rot13_client") {
   deps = [
-    ":client",
+    ":client_component",
   ]
 }
