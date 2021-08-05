@@ -4,7 +4,15 @@
 # found in the LICENSE file.
 
 # Specify the version of the tools to download
-if [[ "$1" == "" ]]; then
+if [[ "$1" == "--help" || "$1" == "-h" ]]; then
+  echo "$0 [<sdk_version>]"
+  echo
+  echo "Downloads the specified SDK version for the current platform"
+  echo "sdk_version can be any valid SDK version string"
+  echo "Use 'latest' (default) for the appropriate LATEST_LINUX or LATEST_MAC"
+  echo "Use 'current' for the version in the SDK meta/manifest.json"
+  exit 0
+elif [[ "$1" == "" ]]; then
   VER_FUCHSIA_SDK="latest"
 else
   VER_FUCHSIA_SDK="$1"
@@ -63,9 +71,13 @@ ARCH="${PLATFORM}-amd64"
 #    Mac: `gsutil cp gs://fuchsia/development/$INSTANCE_ID/sdk/mac-amd64/gn.tar.gz .`
 
 # If specified version is "latest" get the latest version number
-if [ "${VER_FUCHSIA_SDK}" == "latest" ]; then
+if [[ "${VER_FUCHSIA_SDK}" == "latest" ]]; then
   PLATFORM_UPPER="$(echo "${PLATFORM}" | tr '[:lower:]' '[:upper:]')"
   VER_FUCHSIA_SDK="$(curl -sL "https://storage.googleapis.com/fuchsia/development/LATEST_${PLATFORM_UPPER}")"
+elif [[ "${VER_FUCHSIA_SDK}" == "current" || "${VER_FUCHSIA_SDK}" == "sdk" ]]; then
+  # shellcheck disable=SC1090
+  source "${FUCHSIA_SDK_DIR}/bin/fuchsia-common.sh" || exit $?
+  VER_FUCHSIA_SDK="$(get-sdk-version)"
 fi
 
 echo "Downloading Fuchsia SDK ${VER_FUCHSIA_SDK} ..."
@@ -81,7 +93,7 @@ echo
 
 
 # Delete existing SDK
-if [ -d "${FUCHSIA_SDK_DIR}" ]; then
+if [[ -d "${FUCHSIA_SDK_DIR}" ]]; then
   echo "Removing existing SDK..."
   # Remove entire folder and remake folder of the same name to remove hidden files
   # e.g. third_party/fuchsia-sdk/.build-id/
@@ -96,4 +108,4 @@ cp -r "${TMP_SDK_DIR}/." "${FUCHSIA_SDK_DIR}"
 
 cleanup
 
-echo "New SDK downloaded and extracted successfully to ${FUCHSIA_SDK_DIR}."
+echo "New SDK ${VER_FUCHSIA_SDK} downloaded and extracted successfully to ${FUCHSIA_SDK_DIR}."
