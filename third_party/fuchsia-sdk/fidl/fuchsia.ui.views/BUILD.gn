@@ -13,6 +13,7 @@ fidl_library("fuchsia.ui.views") {
   public_deps = [ "../zx" ]
   sources = [
     "commands.fidl",
+    "flatland_tokens.fidl",
     "focuser.fidl",
     "view.fidl",
     "view_ref.fidl",
