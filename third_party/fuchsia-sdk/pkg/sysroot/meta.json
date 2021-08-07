@@ -4,9 +4,9 @@
   "versions": {
     "arm64": {
       "debug_libs": [
-        ".build-id/41/f827b9a753365c.debug",
-        ".build-id/92/bc478ee27fe819.debug",
-        ".build-id/76/9f06c9758967c3.debug"
+        ".build-id/2e/5e7337e6ae6aaa.debug",
+        ".build-id/e1/95d8dfca8701cd.debug",
+        ".build-id/c0/37a5b30cc3eb87.debug"
       ],
       "dist_dir": "arch/arm64/sysroot",
       "dist_libs": [
@@ -273,9 +273,9 @@
     },
     "x64": {
       "debug_libs": [
-        ".build-id/1f/060b88d0100331.debug",
-        ".build-id/9c/2800f3f160fe31.debug",
-        ".build-id/04/b8dacaf5a8ef07.debug"
+        ".build-id/30/3f36c6989c288d.debug",
+        ".build-id/18/3b9ec5fe2b8282.debug",
+        ".build-id/61/a121f4aaa7624c.debug"
       ],
       "dist_dir": "arch/x64/sysroot",
       "dist_libs": [

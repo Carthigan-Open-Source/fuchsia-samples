@@ -127,6 +127,7 @@
     "pkg/async-default/BUILD.gn",
     "pkg/async-loop-cpp/BUILD.gn",
     "pkg/async-loop-default/BUILD.gn",
+    "pkg/async-loop-testing/BUILD.gn",
     "pkg/async-loop/BUILD.gn",
     "pkg/async-testing/BUILD.gn",
     "pkg/async/BUILD.gn",

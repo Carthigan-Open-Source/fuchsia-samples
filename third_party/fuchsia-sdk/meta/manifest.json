@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "6.20210806.3.1",
+  "id": "6.20210807.1.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -585,6 +585,10 @@
       "type": "cc_prebuilt_library"
     },
     {
+      "meta": "pkg/async-loop-testing/meta.json",
+      "type": "cc_source_library"
+    },
+    {
       "meta": "pkg/async-loop/meta.json",
       "type": "cc_source_library"
     },
@@ -746,6 +750,10 @@
     },
     {
       "meta": "tools/arm64/blobfs-compression-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/arm64/blobfs_do_not_depend-meta.json",
       "type": "host_tool"
     },
     {
@@ -926,6 +934,10 @@
     },
     {
       "meta": "tools/x64/blobfs-compression-meta.json",
+      "type": "host_tool"
+    },
+    {
+      "meta": "tools/x64/blobfs_do_not_depend-meta.json",
       "type": "host_tool"
     },
     {
