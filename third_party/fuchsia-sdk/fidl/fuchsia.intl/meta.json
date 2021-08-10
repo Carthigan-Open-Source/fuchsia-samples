@@ -1,10 +1,14 @@
 {
-  "deps": [],
+  "deps": [
+    "zx"
+  ],
   "name": "fuchsia.intl",
   "root": "fidl/fuchsia.intl",
   "sources": [
+    "fidl/fuchsia.intl/calendar.fidl",
     "fidl/fuchsia.intl/intl.fidl",
-    "fidl/fuchsia.intl/property_provider.fidl"
+    "fidl/fuchsia.intl/property_provider.fidl",
+    "fidl/fuchsia.intl/time_zones.fidl"
   ],
   "type": "fidl_library"
 }
