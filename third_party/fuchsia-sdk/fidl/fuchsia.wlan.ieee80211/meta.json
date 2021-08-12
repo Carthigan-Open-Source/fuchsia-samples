@@ -5,6 +5,7 @@
   "sources": [
     "fidl/fuchsia.wlan.ieee80211/constants.fidl",
     "fidl/fuchsia.wlan.ieee80211/reason_code.fidl",
+    "fidl/fuchsia.wlan.ieee80211/rsn.fidl",
     "fidl/fuchsia.wlan.ieee80211/status_code.fidl"
   ],
   "type": "fidl_library"
