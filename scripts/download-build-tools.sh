@@ -155,11 +155,7 @@ echo "Patching gsutil for python3"
 chmod u+w "${DOWNLOADS_DIR}/gsutil-${ARCH}/gsutil"
 sed -i'.bak' 's~^#!/usr/bin/env python$~#!/usr/bin/env python3~g' "${DOWNLOADS_DIR}/gsutil-${ARCH}/gsutil"
 
-if [ ! -x "$(command -v gsutil)" ]; then
-  echo "Creating symlink to downloaded gsutil"
-  ln -sf "../../../buildtools/downloads/gsutil-${ARCH}/gsutil" "${REPO_ROOT}/third_party/fuchsia-sdk/bin/gsutil"
-else
-  echo "Skipping symlink to gsutil since already present in PATH"
-fi
+echo "Creating symlink to downloaded gsutil"
+ln -sf "../../../buildtools/downloads/gsutil-${ARCH}/gsutil" "${REPO_ROOT}/third_party/fuchsia-sdk/bin/gsutil"
 
 echo "All build tools downloaded and extracted successfully to ${BUILD_TOOLS_DIR}"
