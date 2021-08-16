@@ -38,6 +38,7 @@ FUCHSIA_SDK_DIR="${THIRD_PARTY_DIR}/fuchsia-sdk" # finds path to //third_party/f
 TMP_SDK_DOWNLOAD_DIR=$(mktemp -d)
 DOWNLOADED_SDK_PATH="${TMP_SDK_DOWNLOAD_DIR}/gn-sdk.tar.gz"
 TMP_SDK_DIR=$(mktemp -d)
+SDK_VERSION_FILE="${SCRIPT_SRC_DIR}/../sdk.version"
 
 cleanup() {
   # Remove the SDK downloads directory
@@ -75,9 +76,12 @@ if [[ "${VER_FUCHSIA_SDK}" == "latest" ]]; then
   PLATFORM_UPPER="$(echo "${PLATFORM}" | tr '[:lower:]' '[:upper:]')"
   VER_FUCHSIA_SDK="$(curl -sL "https://storage.googleapis.com/fuchsia/development/LATEST_${PLATFORM_UPPER}")"
 elif [[ "${VER_FUCHSIA_SDK}" == "current" || "${VER_FUCHSIA_SDK}" == "sdk" ]]; then
-  # shellcheck disable=SC1090
-  source "${FUCHSIA_SDK_DIR}/bin/fuchsia-common.sh" || exit $?
-  VER_FUCHSIA_SDK="$(get-sdk-version)"
+  if [[ ! -f "${SDK_VERSION_FILE}" ]]; then
+    echo "SDK version file ${SDK_VERSION_FILE} does not exist, run this script with 'latest' to refresh this file"
+    cleanup
+    exit 1
+  fi
+  VER_FUCHSIA_SDK="$(cat "${SDK_VERSION_FILE}")"
 fi
 
 echo "Downloading Fuchsia SDK ${VER_FUCHSIA_SDK} ..."
@@ -105,6 +109,9 @@ fi
 
 # Copy new SDK to SDK dir
 cp -r "${TMP_SDK_DIR}/." "${FUCHSIA_SDK_DIR}"
+
+# Write out the downloaded SDK version
+echo "${VER_FUCHSIA_SDK}" > "${SDK_VERSION_FILE}"
 
 cleanup
 
