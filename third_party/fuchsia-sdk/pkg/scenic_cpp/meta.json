@@ -20,6 +20,7 @@
     "pkg/scenic_cpp/include/lib/ui/scenic/cpp/id.h",
     "pkg/scenic_cpp/include/lib/ui/scenic/cpp/resources.h",
     "pkg/scenic_cpp/include/lib/ui/scenic/cpp/session.h",
+    "pkg/scenic_cpp/include/lib/ui/scenic/cpp/view_identity.h",
     "pkg/scenic_cpp/include/lib/ui/scenic/cpp/view_ref_pair.h",
     "pkg/scenic_cpp/include/lib/ui/scenic/cpp/view_token_pair.h"
   ],
@@ -31,6 +32,7 @@
     "pkg/scenic_cpp/commands_sizing.cc",
     "pkg/scenic_cpp/resources.cc",
     "pkg/scenic_cpp/session.cc",
+    "pkg/scenic_cpp/view_identity.cc",
     "pkg/scenic_cpp/view_ref_pair.cc",
     "pkg/scenic_cpp/view_token_pair.cc"
   ],
