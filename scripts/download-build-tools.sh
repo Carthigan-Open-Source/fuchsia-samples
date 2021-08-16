@@ -146,9 +146,20 @@ ln -sf "../downloads/gn-${ARCH}/gn" "${DEPOT_TOOLS_DIR}/gn"
 ln -sf "../downloads/ninja-${ARCH}/ninja" "${DEPOT_TOOLS_DIR}/ninja"
 ln -sf "../downloads/buildidtool-${ARCH}/buildidtool" "${DEPOT_TOOLS_DIR}/buildidtool"
 ln -sf "../downloads/gsutil-${ARCH}/gsutil" "${DEPOT_TOOLS_DIR}/gsutil"
-if [ ! -x "$(command -v gsutil)" ]; then
-  ln -sf "../../../buildtools/downloads/gsutil-${ARCH}/gsutil" "${REPO_ROOT}/third_party/fuchsia-sdk/bin/gsutil"
-fi
 echo "complete."
+
+# Patch downloaded gsutil to use python3 instead of python
+# https://www.debian.org/doc/packaging-manuals/python-policy/
+# TODO: Fix this upstream in https://chrome-infra-packages.appspot.com/p/infra/3pp/tools/gsutil/+/
+echo "Patching gsutil for python3"
+chmod u+w "${DOWNLOADS_DIR}/gsutil-${ARCH}/gsutil"
+sed -i'.bak' 's~^#!/usr/bin/env python$~#!/usr/bin/env python3~g' "${DOWNLOADS_DIR}/gsutil-${ARCH}/gsutil"
+
+if [ ! -x "$(command -v gsutil)" ]; then
+  echo "Creating symlink to downloaded gsutil"
+  ln -sf "../../../buildtools/downloads/gsutil-${ARCH}/gsutil" "${REPO_ROOT}/third_party/fuchsia-sdk/bin/gsutil"
+else
+  echo "Skipping symlink to gsutil since already present in PATH"
+fi
 
 echo "All build tools downloaded and extracted successfully to ${BUILD_TOOLS_DIR}"

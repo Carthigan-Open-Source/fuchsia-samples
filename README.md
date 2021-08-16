@@ -10,11 +10,8 @@ components outside the Fuchsia source code tree.
 1. Install required dependencies for building:
 
     ```
-    sudo apt-get install curl unzip clang python python2
+    sudo apt-get install curl unzip clang python3
     ```
-
-    Note that some distributions may not have a python2 package, an alternative
-    could be `python2.7`.
 
 1. Clone this repo and submodules:
     ```
