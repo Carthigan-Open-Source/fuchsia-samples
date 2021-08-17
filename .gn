@@ -4,3 +4,6 @@
 
 # The location of the build configuration file.
 buildconfig = "//build/BUILDCONFIG.gn"
+
+# Force python3 to be used by default, similar to https://crrev.com/c/2515787
+script_executable = "python3"
