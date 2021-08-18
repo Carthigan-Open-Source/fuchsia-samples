@@ -6,7 +6,7 @@
       "x64"
     ]
   },
-  "id": "6.20210816.1.1",
+  "id": "6.20210817.3.1",
   "parts": [
     {
       "meta": "bin/fconfig-meta.json",
@@ -731,6 +731,10 @@
     {
       "meta": "pkg/vulkan/meta.json",
       "type": "cc_prebuilt_library"
+    },
+    {
+      "meta": "pkg/vulkan/vulkan.json",
+      "type": "data"
     },
     {
       "meta": "pkg/vulkan_layers/meta.json",

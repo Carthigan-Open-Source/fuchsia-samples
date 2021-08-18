@@ -1,0 +1,7 @@
+{
+  "data": [
+    "pkg/vulkan/client.shard.cml"
+  ],
+  "name": "vulkan",
+  "type": "component_manifest"
+}
