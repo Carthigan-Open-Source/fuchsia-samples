@@ -1,9 +1,0 @@
-{
-  "deps": [],
-  "name": "fuchsia.metrics",
-  "root": "fidl/fuchsia.metrics",
-  "sources": [
-    "fidl/fuchsia.metrics/metric_event_logger.fidl"
-  ],
-  "type": "fidl_library"
-}

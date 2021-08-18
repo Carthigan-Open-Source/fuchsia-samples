@@ -1,9 +1,0 @@
-{
-  "files": [
-    "tools/fidl-format"
-  ],
-  "name": "fidl-format",
-  "root": "tools",
-  "target_files": {},
-  "type": "host_tool"
-}

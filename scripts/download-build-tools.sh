@@ -137,6 +137,8 @@ download_cipd "gsutil"  "infra/3pp/tools/gsutil"     "version:2@4.62"           
 # buildidtool is used to extract build id symbols from binaries.
 download_cipd "buildidtool"  "fuchsia/tools/buildidtool"  "git_revision:5c546d2e55ae0a2afe565333c6118a48780f8017" "${ARCH}"
 
+# Download the SDK using the current sdk.version file
+"${SCRIPT_SRC_DIR}/update-fuchsia-sdk.sh" "current"
 
 # Always refresh the symlinks because this script may have been updated
 echo -e "Rebuilding symlinks in ${DEPOT_TOOLS_DIR} ...\c"
@@ -155,6 +157,7 @@ echo "Patching gsutil for python3"
 chmod u+w "${DOWNLOADS_DIR}/gsutil-${ARCH}/gsutil"
 sed -i'.bak' 's~^#!/usr/bin/env python$~#!/usr/bin/env python3~g' "${DOWNLOADS_DIR}/gsutil-${ARCH}/gsutil"
 
+# This must be done after update-fuchsia-sdk.sh so the SDK will use this gsutil binary
 echo "Creating symlink to downloaded gsutil"
 ln -sf "../../../buildtools/downloads/gsutil-${ARCH}/gsutil" "${REPO_ROOT}/third_party/fuchsia-sdk/bin/gsutil"
 

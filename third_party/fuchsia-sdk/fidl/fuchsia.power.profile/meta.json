@@ -1,9 +1,0 @@
-{
-  "deps": [],
-  "name": "fuchsia.power.profile",
-  "root": "fidl/fuchsia.power.profile",
-  "sources": [
-    "fidl/fuchsia.power.profile/profile.fidl"
-  ],
-  "type": "fidl_library"
-}

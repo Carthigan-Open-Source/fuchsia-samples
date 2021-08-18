@@ -1,9 +1,0 @@
-{
-  "files": [
-    "tools/arm64/fidlgen_banjo"
-  ],
-  "name": "fidlgen_banjo",
-  "root": "tools",
-  "target_files": {},
-  "type": "host_tool"
-}
