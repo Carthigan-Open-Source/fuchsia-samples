@@ -27,7 +27,7 @@ config("release") {
 
 # This config defines the default libraries applied to all targets.
 config("default_libs") {
-  if (is_linux) {
+  if (is_linux || is_mac) {
     libs = [
       "dl",
       "pthread",

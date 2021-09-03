@@ -3,7 +3,7 @@
 # found in the LICENSE file.
 
 config("compiler_defaults") {
-  if (current_os == "linux") {
+  if (current_os == "linux" || current_os == "mac") {
     cflags = [
       "-fPIC",
       "-pthread",

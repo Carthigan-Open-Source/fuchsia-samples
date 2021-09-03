@@ -232,10 +232,10 @@ template("clang_toolchain") {
     if (use_strip) {
       if (toolchain_args.current_os == "mac") {
         strip = "xcrun strip -Sx"
+        buildidtool = rebase_path("//buildtools/mac64/buildidtool", root_build_dir)
       } else {
         strip = "${params.prefix}/llvm-objcopy"
-        buildidtool =
-            rebase_path("//buildtools/linux64/buildidtool", root_build_dir)
+        buildidtool = rebase_path("//buildtools/linux64/buildidtool", root_build_dir)
       }
     }
 
