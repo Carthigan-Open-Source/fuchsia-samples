@@ -93,11 +93,11 @@ default_compiler_configs = [
 # Override the default usage of the system readelf binary to use the local llvm-readelf
 # This is used in populate_build_id_dir.py and prepare_package_inputs.py which default to the system readelf
 if (host_os == "linux") {
-  readelf_exec_override = "//buildtools/linux64/clang-linux-amd64/bin/llvm-readelf"
+  fuchsia_sdk_readelf_exec = "//buildtools/linux64/clang-linux-amd64/bin/llvm-readelf"
 } else if (host_os == "mac") {
-  readelf_exec_override = "//buildtools/mac64/clang-mac-amd64/bin/llvm-readelf"
+  fuchsia_sdk_readelf_exec = "//buildtools/mac64/clang-mac-amd64/bin/llvm-readelf"
 } else {
-  assert(defined(readelf_exec_override), "host_os is not linux or mac: " + host_os)
+  assert(defined(fuchsia_sdk_readelf_exec), "host_os is not linux or mac: " + host_os)
 }
 
 if (is_fuchsia) {
