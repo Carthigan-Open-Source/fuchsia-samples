@@ -22,21 +22,30 @@ if (is_fuchsia) {
     ]
     outputs = [ "${root_out_dir}/{{source_file_part}}" ]
   }
+
+  copy("tests") {
+    testonly = true
+    deps = [
+      "//src/calculator:tests",
+      "//src/hello_world:tests",
+      "//src/rot13:tests",
+    ]
+    sources = [
+      "${target_gen_dir}/src/hello_world/hello_world_test/hello_world_test.far",
+      "${target_gen_dir}/src/calculator/engine/engine_unittest/engine_unittest.far",
+      "${target_gen_dir}/src/rot13/server/rot13_unittests/rot13_unittests.far",
+    ]
+    outputs = [ "${root_out_dir}/{{source_file_part}}" ]
+  }
 } else {
   group("default") {
     deps = [ "//src/hello_world" ]
   }
-}
 
-group("tests") {
-  testonly = true
-  deps = [ "//src/hello_world:tests" ]
-  if (is_fuchsia) {
-    deps += [
-      "//src/calculator:tests",
-      "//src/rot13:tests",
-    ]
-  }
+  group("tests") {
+    testonly = true
+    deps = [ "//src/hello_world:tests" ]
+  } 
 }
 
 # build all the targets exposed by the Fuchsia sdk.

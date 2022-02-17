@@ -84,3 +84,45 @@ protocol between the components.
       // ...
     }
     ```
+
+## Run the unit tests
+
+1.  Execute the unit test suite using `ffx test run`. This resolves the
+    component from the package repository and executes the tests:
+
+    ```
+    $ ffx test run fuchsia-pkg://fuchsia.com/rot13_unittests#meta/rot13_unittests.cm
+    ```
+
+1.  Verify that the test cases pass:
+
+    ```
+    Running test 'fuchsia-pkg://fuchsia.com/rot13_unittests#meta/rot13_unittests.cm'
+    [RUNNING]	Rot13Test.TrueTest
+    [stdout - Rot13Test.TrueTest]
+    Running main() from ../../third_party/googletest/src/googletest/src/gtest_main.cc
+    [PASSED]	Rot13Test.TrueTest
+    [RUNNING]	Rot13Test.Encrypt_EdgeCases
+    [stdout - Rot13Test.Encrypt_EdgeCases]
+    Running main() from ../../third_party/googletest/src/googletest/src/gtest_main.cc
+    [PASSED]	Rot13Test.Encrypt_EdgeCases
+    [RUNNING]	Rot13Test.Encrypt_HelloWorld
+    [stdout - Rot13Test.Encrypt_HelloWorld]
+    Running main() from ../../third_party/googletest/src/googletest/src/gtest_main.cc
+    [PASSED]	Rot13Test.Encrypt_HelloWorld
+    [RUNNING]	Rot13Test.Encrypt_Empty
+    [stdout - Rot13Test.Encrypt_Empty]
+    Running main() from ../../third_party/googletest/src/googletest/src/gtest_main.cc
+    [PASSED]	Rot13Test.Encrypt_Empty
+    [RUNNING]	Rot13Test.Checksum_Empty
+    [stdout - Rot13Test.Checksum_Empty]
+    Running main() from ../../third_party/googletest/src/googletest/src/gtest_main.cc
+    [PASSED]	Rot13Test.Checksum_Empty
+    [RUNNING]	Rot13Test.Checksum_HelloWorld
+    [stdout - Rot13Test.Checksum_HelloWorld]
+    Running main() from ../../third_party/googletest/src/googletest/src/gtest_main.cc
+    [PASSED]	Rot13Test.Checksum_HelloWorld
+
+    6 out of 6 tests passed...
+    fuchsia-pkg://fuchsia.com/rot13_unittests#meta/rot13_unittests.cm completed with result: PASSED
+    ```

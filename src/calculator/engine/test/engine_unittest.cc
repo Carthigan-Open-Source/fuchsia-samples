@@ -2,7 +2,7 @@
 // Use of this source code is governed by a BSD-style license that can be
 // found in the LICENSE file.
 
-/// Test cases for the math engine that run on the development host.
+/// Unit test cases for the math engine.
 
 #include <gtest/gtest.h>
 
@@ -11,32 +11,32 @@
 namespace calculator_engine {
 
 /// The fixture for testing class the calculator engine.
-class EngineHostUnitTest : public ::testing::Test {
+class EngineUnitTest : public ::testing::Test {
  protected:
-  EngineHostUnitTest() = default;
+  EngineUnitTest() = default;
 };
 
-TEST_F(EngineHostUnitTest, Negate) {
+TEST_F(EngineUnitTest, Negate) {
   double result = negate(3.5);
   EXPECT_DOUBLE_EQ(-3.5, result);
 }
 
-TEST_F(EngineHostUnitTest, Add) {
+TEST_F(EngineUnitTest, Add) {
   double result = add(3.5, 2.5);
   EXPECT_DOUBLE_EQ(6., result);
 }
 
-TEST_F(EngineHostUnitTest, Subtract) {
+TEST_F(EngineUnitTest, Subtract) {
   double result = subtract(3.5, 2.5);
   EXPECT_DOUBLE_EQ(1., result);
 }
 
-TEST_F(EngineHostUnitTest, Multiply) {
+TEST_F(EngineUnitTest, Multiply) {
   double result = multiply(3.5, 2.5);
   EXPECT_DOUBLE_EQ(8.75, result);
 }
 
-TEST_F(EngineHostUnitTest, Divide) {
+TEST_F(EngineUnitTest, Divide) {
   double result = divide(3.5, 2.5);
   EXPECT_DOUBLE_EQ(1.4, result);
 }

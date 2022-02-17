@@ -64,3 +64,43 @@ between the components.
     [calculator_realm/client] INFO: Request: 2 + 2
     [calculator_realm/client] INFO: Result: 4
     ```
+
+## Run the unit tests
+
+1.  Execute the unit test suite using `ffx test run`. This resolves the
+    component from the package repository and executes the tests:
+
+    ```
+    $ ffx test run fuchsia-pkg://fuchsia.com/engine_unittest#meta/engine_unittest.cm
+    ```
+
+1.  Verify that the test cases pass:
+
+    ```
+    Running test 'fuchsia-pkg://fuchsia.com/engine_unittest#meta/engine_unittest.cm'
+    [RUNNING]	main
+    [stdout - main]
+    Running main() from ../../third_party/googletest/src/googletest/src/gtest_main.cc
+    [==========] Running 5 tests from 1 test suite.
+    [----------] Global test environment set-up.
+    [----------] 5 tests from EngineUnitTest
+    [ RUN      ] EngineUnitTest.Negate
+    [       OK ] EngineUnitTest.Negate (11 ms)
+    [ RUN      ] EngineUnitTest.Add
+    [       OK ] EngineUnitTest.Add (12 ms)
+    [ RUN      ] EngineUnitTest.Subtract
+    [       OK ] EngineUnitTest.Subtract (12 ms)
+    [ RUN      ] EngineUnitTest.Multiply
+    [       OK ] EngineUnitTest.Multiply (11 ms)
+    [ RUN      ] EngineUnitTest.Divide
+    [       OK ] EngineUnitTest.Divide (11 ms)
+    [----------] 5 tests from EngineUnitTest (60 ms total)
+
+    [----------] Global test environment tear-down
+    [==========] 5 tests from 1 test suite ran. (66 ms total)
+    [  PASSED  ] 5 tests.
+    [PASSED]	main
+
+    1 out of 1 tests passed...
+    fuchsia-pkg://fuchsia.com/engine_unittest#meta/engine_unittest.cm completed with result: PASSED
+    ```

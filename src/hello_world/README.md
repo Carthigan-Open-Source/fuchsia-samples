@@ -57,3 +57,25 @@ with shared and static libraries as dependencies.
     [hello_world][I] Hello, world
     [hello_world][I] cppthreads: hello
     ```
+
+## Run the unit tests
+
+1.  Execute the unit test suite using `ffx test run`. This resolves the
+    component from the package repository and executes the tests:
+
+    ```
+    $ ffx test run fuchsia-pkg://fuchsia.com/hello_world_test#meta/hello_world_test.cm
+    ```
+
+1.  Verify that the test cases pass:
+
+    ```
+    Running test 'fuchsia-pkg://fuchsia.com/hello_world_test#meta/hello_world_test.cm'
+    [RUNNING]	HelloWorldTest.True
+    [stdout - HelloWorldTest.True]
+    Running main() from ../../third_party/googletest/src/googletest/src/gtest_main.cc
+    [PASSED]	HelloWorldTest.True
+
+    1 out of 1 tests passed...
+    fuchsia-pkg://fuchsia.com/hello_world_test#meta/hello_world_test.cm completed with result: PASSED
+    ```

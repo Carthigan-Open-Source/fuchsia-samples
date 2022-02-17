@@ -1,0 +1,9 @@
+{
+    include: [
+        "syslog/client.shard.cml",
+        "sys/testing/elf_test_runner.shard.cml",
+    ],
+    program: {
+        binary: "rot13_unittests__exec",
+    },
+}
