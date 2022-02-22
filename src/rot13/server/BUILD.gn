@@ -2,15 +2,17 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
+import("//third_party/fuchsia-sdk/build/component.gni")
+import("//third_party/fuchsia-sdk/build/package.gni")
+import("//third_party/fuchsia-sdk/build/test.gni")
+
 #tests group
 group("tests") {
   testonly = true
-  if (is_fuchsia) {
-    public_deps = [
-      ":rot13_unittests",
-      ":rot13_unittests_package",
-    ]
-  }
+  public_deps = [
+    ":rot13_unittests",
+    ":rot13_unittests_package",
+  ]
 }
 
 # Keep the app in a lib component so it can be reused by tests
@@ -48,33 +50,28 @@ executable("rot13_server_bin") {
   ]
 }
 
-if (is_fuchsia) {
-  import("//third_party/fuchsia-sdk/build/component.gni")
-  import("//third_party/fuchsia-sdk/build/package.gni")
-  import("//third_party/fuchsia-sdk/build/test.gni")
+# Fuchsia components and packages
+fuchsia_component("server_component") {
+  manifest = "meta/rot13_server.cml"
+  data_deps = [
+    ":rot13_server_bin",
+  ]
+}
 
-  fuchsia_component("server_component") {
-    manifest = "meta/rot13_server.cml"
-    data_deps = [
-      ":rot13_server_bin",
-    ]
-  }
+fuchsia_package("rot13_server") {
+  deps = [
+    ":server_component",
+  ]
+}
 
-  fuchsia_package("rot13_server") {
-    deps = [
-      ":server_component",
-    ]
-  }
-
-  fuchsia_test("rot13_unittests") {
-    manifest = "meta/rot13_unittests.cml"
-    sources = [
-      "rot13_unittests.cc",
-    ]
-    deps = [
-      ":impl_lib",
-      "//third_party/googletest:gtest",
-      "//third_party/googletest:gtest_main",
-    ]
-  }
+fuchsia_test("rot13_unittests") {
+  manifest = "meta/rot13_unittests.cml"
+  sources = [
+    "rot13_unittests.cc",
+  ]
+  deps = [
+    ":impl_lib",
+    "//third_party/googletest:gtest",
+    "//third_party/googletest:gtest_main",
+  ]
 }

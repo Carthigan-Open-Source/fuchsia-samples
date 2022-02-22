@@ -23,10 +23,8 @@ REPO_ROOT="$(get_gn_root)" # finds path to REPO_ROOT
 "${REPO_ROOT}/scripts/build.sh"
 "${REPO_ROOT}/tests/build-all-sdk-targets.sh"
 "${REPO_ROOT}/tests/run-far-tests.sh"
-"${REPO_ROOT}/tests/run-host-tests.sh"
 
 # Build again in release mode.
 "${REPO_ROOT}/scripts/build.sh" --release
 "${REPO_ROOT}/tests/build-all-sdk-targets.sh" --release
 "${REPO_ROOT}/tests/run-far-tests.sh" --release
-"${REPO_ROOT}/tests/run-host-tests.sh" --release
