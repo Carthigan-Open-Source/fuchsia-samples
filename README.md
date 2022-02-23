@@ -112,11 +112,11 @@ run on x64 hosts. Native Vulkan support on the host is required for graphics sup
     ```
 1. Start the package server:
     ```
-    ./third_party/fuchsia-sdk/bin/fserve.sh --image qemu-x64
+    ./third_party/fuchsia-sdk/tools/x64/fserve --image qemu-x64
     ```
 1. SSH to the emulator:
     ```
-    ./third_party/fuchsia-sdk/bin/fssh.sh
+    ./third_party/fuchsia-sdk/tools/x64/fssh
     ```
 
 ## Emulating arm64 on x64 hosts
@@ -139,9 +139,9 @@ access is only via serial console or SSH.
     ```
 1. Start the package server:
     ```
-    ./third_party/fuchsia-sdk/bin/fserve.sh --image qemu-arm64
+    ./third_party/fuchsia-sdk/tools/x64/fserve --image qemu-arm64
     ```
 1. SSH to the emulator:
     ```
-    ./third_party/fuchsia-sdk/bin/fssh.sh
+    ./third_party/fuchsia-sdk/tools/x64/fssh
     ```

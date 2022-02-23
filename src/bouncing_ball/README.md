@@ -18,7 +18,7 @@ ball using Scenic.
 1.  Start a local package repository instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/fserve.sh --image workstation.qemu-x64-release
+    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image workstation.qemu-x64-release
     ```
 
 > Note: This sample requires an image configuration that supports graphical
@@ -35,7 +35,7 @@ ball using Scenic.
 1.  Publish the FAR package to your local package repository:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/fpublish.sh out/x64/bouncing_ball.far
+    $ ./third_party/fuchsia-sdk/tools/x64/fpublish out/x64/bouncing_ball.far
     ```
 
 ## Run the sample

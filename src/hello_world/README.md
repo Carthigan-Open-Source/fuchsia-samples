@@ -22,7 +22,7 @@ with shared and static libraries as dependencies.
 1.  Start a local package repository instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/fserve.sh --image qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image qemu-x64
     ```
 
 ## Build the sample
@@ -36,7 +36,7 @@ with shared and static libraries as dependencies.
 1.  Publish the FAR package to your local package repository:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/fpublish.sh out/x64/hello_world.far
+    $ ./third_party/fuchsia-sdk/tools/x64/fpublish out/x64/hello_world.far
     ```
 
 ## Run the sample

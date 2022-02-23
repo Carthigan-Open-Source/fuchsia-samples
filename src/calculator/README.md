@@ -31,7 +31,7 @@ between the components.
 1.  Start a local package repository instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/fserve.sh --image qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image qemu-x64
     ```
 
 ## Build the sample
@@ -45,7 +45,7 @@ between the components.
 1.  Publish the FAR package to your local package repository:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/fpublish.sh out/x64/calculator-example.far
+    $ ./third_party/fuchsia-sdk/tools/x64/fpublish out/x64/calculator-example.far
     ```
 
 ## Run the sample
