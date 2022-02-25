@@ -1,0 +1,14 @@
+library fuchsia.sdk.examples.fidl;
+
+type Greeting = struct {
+    text string;
+};
+
+@discoverable
+protocol GreetingService {
+    Greet(struct {
+        greeting box<Greeting>;
+    }) -> (struct {
+        greeting box<Greeting>;
+    });
+};

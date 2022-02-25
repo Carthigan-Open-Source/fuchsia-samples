@@ -68,6 +68,12 @@ FIDL protocol server and client implementing a simple ROT13 encoding interface.
 
 To get started, see the [README](src/rot13/README.md).
 
+#### realm_builder
+
+Integration test component using the Realm Builder library.
+
+To get started, see the [README](src/realm_builder/README.md).
+
 ### Repository structure
 #### build
 The `build` directory contains the build configuration for the sample including

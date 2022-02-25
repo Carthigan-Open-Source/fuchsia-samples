@@ -1,0 +1,30 @@
+// Copyright 2022 The Fuchsia Authors. All rights reserved.
+// Use of this source code is governed by a BSD-style license that can be
+// found in the LICENSE file.
+{
+    include: [
+        "syslog/elf_stdio.shard.cml",
+    ],
+
+    // Information about the program to run.
+    program: {
+        // Use the built-in ELF runner.
+        runner: "elf",
+
+        // The binary to run for this component.
+        binary: "greeter_exe",
+    },
+
+    // Capabilities provided by this component.
+    capabilities: [
+        {
+            protocol: "fuchsia.sdk.examples.fidl.GreetingService",
+        }
+    ],
+    expose: [
+        {
+            from: "self",
+            protocol: "fuchsia.sdk.examples.fidl.GreetingService",
+        }
+    ]
+}

@@ -31,12 +31,15 @@ copy("tests") {
   deps = [
     "//src/calculator:tests",
     "//src/hello_world:tests",
+    "//src/realm_builder:tests",
     "//src/rot13:tests",
   ]
   sources = [
     "${target_gen_dir}/src/hello_world/hello_world_test/hello_world_test.far",
     "${target_gen_dir}/src/calculator/engine/engine_unittest/engine_unittest.far",
     "${target_gen_dir}/src/rot13/server/rot13_unittests/rot13_unittests.far",
+    "${target_gen_dir}/src/realm_builder/greeting_service/greeting_service.far",
+    "${target_gen_dir}/src/realm_builder/greeter_test/greeter_test.far",
   ]
   outputs = [ "${root_out_dir}/{{source_file_part}}" ]
 }
