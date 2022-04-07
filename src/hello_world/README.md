@@ -45,13 +45,13 @@ with shared and static libraries as dependencies.
     component from the package repository and starts it:
 
     ```
-    $ ffx component run fuchsia-pkg://fuchsia.com/hello_world#meta/hello_world.cm
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx component run fuchsia-pkg://fuchsia.com/hello_world#meta/hello_world.cm
     ```
 
 1.  View the greeting messages in the system log using `ffx target log`:
 
     ```
-    $ ffx target log watch
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx target log watch
     ...
     [hello_world][I] pthreads: hello
     [hello_world][I] Hello, world
@@ -64,7 +64,7 @@ with shared and static libraries as dependencies.
     component from the package repository and executes the tests:
 
     ```
-    $ ffx test run fuchsia-pkg://fuchsia.com/hello_world_test#meta/hello_world_test.cm
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx test run fuchsia-pkg://fuchsia.com/hello_world_test#meta/hello_world_test.cm
     ```
 
 1.  Verify that the test cases pass:

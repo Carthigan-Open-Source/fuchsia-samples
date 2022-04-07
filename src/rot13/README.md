@@ -55,13 +55,13 @@ protocol between the components.
     component from the package repository and starts it:
 
     ```
-    $ ffx component run fuchsia-pkg://fuchsia.com/rot13-example#meta/rot13_realm.cm
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx component run fuchsia-pkg://fuchsia.com/rot13-example#meta/rot13_realm.cm
     ```
 
 1.  View the result messages in the system log using `ffx target log`:
 
     ```
-    $ ffx target log watch
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx target log watch
     [rot13_realm/rot13_client] INFO: ***** Message: hello fuchsia has checksum of 1303
     [rot13_realm/rot13_client] INFO: Rotated message is uryyb shpufvn
     [rot13_realm/rot13_client] INFO: unrotated message = hello fuchsia
@@ -91,7 +91,7 @@ protocol between the components.
     component from the package repository and executes the tests:
 
     ```
-    $ ffx test run fuchsia-pkg://fuchsia.com/rot13_unittests#meta/rot13_unittests.cm
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx test run fuchsia-pkg://fuchsia.com/rot13_unittests#meta/rot13_unittests.cm
     ```
 
 1.  Verify that the test cases pass:

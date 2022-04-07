@@ -44,7 +44,7 @@ ball using Scenic.
     component from the package repository and adds it to the session manager:
 
     ```
-    $ ffx session add fuchsia-pkg://fuchsia.com/bouncing_ball#meta/bouncing_ball.cm
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx session add fuchsia-pkg://fuchsia.com/bouncing_ball#meta/bouncing_ball.cm
     ```
 
 1.  Verify that you can see the bouncing ball animation on your display.

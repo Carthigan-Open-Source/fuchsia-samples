@@ -54,13 +54,13 @@ between the components.
     component from the package repository and starts it:
 
     ```
-    $ ffx component run fuchsia-pkg://fuchsia.com/calculator-example#meta/calculator_realm.cm
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx component run fuchsia-pkg://fuchsia.com/calculator-example#meta/calculator_realm.cm
     ```
 
 1.  View the result messages in the system log using `ffx target log`:
 
     ```
-    $ ffx target log watch
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx target log watch
     [calculator_realm/client] INFO: Request: 2 + 2
     [calculator_realm/client] INFO: Result: 4
     ```
@@ -71,7 +71,7 @@ between the components.
     component from the package repository and executes the tests:
 
     ```
-    $ ffx test run fuchsia-pkg://fuchsia.com/engine_unittest#meta/engine_unittest.cm
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx test run fuchsia-pkg://fuchsia.com/engine_unittest#meta/engine_unittest.cm
     ```
 
 1.  Verify that the test cases pass:

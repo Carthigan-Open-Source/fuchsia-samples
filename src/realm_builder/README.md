@@ -54,7 +54,7 @@ by another component using the Realm Builder testing library.
     component from the package repository and executes the tests:
 
     ```
-    $ ffx test run fuchsia-pkg://fuchsia.com/greeter_test#meta/greeter_test.cm
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx test run fuchsia-pkg://fuchsia.com/greeter_test#meta/greeter_test.cm
     ```
 
 1.  Verify that the test cases pass:
