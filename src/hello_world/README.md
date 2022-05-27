@@ -13,16 +13,17 @@ with shared and static libraries as dependencies.
 
 ## Before you begin
 
-1.  Start a FEMU instance:
+1.  Start an emulator instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/femu.sh -N
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get workstation.qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx emu start workstation.qemu-x64
     ```
 
 1.  Start a local package repository instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image workstation.qemu-x64-release
     ```
 
 ## Build the sample
@@ -33,10 +34,11 @@ with shared and static libraries as dependencies.
     $ ./scripts/build.sh
     ```
 
-1.  Publish the FAR package to your local package repository:
+1.  Publish the FAR packages to your local package repository:
 
     ```
     $ ./third_party/fuchsia-sdk/tools/x64/fpublish out/x64/hello_world.far
+    $ ./third_party/fuchsia-sdk/tools/x64/fpublish out/x64/hello_world_test.far
     ```
 
 ## Run the sample
@@ -48,10 +50,10 @@ with shared and static libraries as dependencies.
     $ ./third_party/fuchsia-sdk/tools/x64/ffx component run fuchsia-pkg://fuchsia.com/hello_world#meta/hello_world.cm
     ```
 
-1.  View the greeting messages in the system log using `ffx target log`:
+1.  View the greeting messages in the system log using `ffx log`:
 
     ```
-    $ ./third_party/fuchsia-sdk/tools/x64/ffx target log watch
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx log --filter hello_world
     ...
     [hello_world][I] pthreads: hello
     [hello_world][I] Hello, world

@@ -135,20 +135,20 @@ run on x64 hosts. Native Vulkan support on the host is required for graphics sup
     ./buildtools/linux64/gn gen out/x64 --args='target_os="fuchsia" target_cpu="x64"'
     ```
 
-1. List the available product bundles, and download the **terminal.qemu-x64** bundle:
+1. List the available product bundles, and download the **workstation.qemu-x64** bundle:
 
    ```shell
    ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle list
    ```
 
    ```shell
-   ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get terminal.qemu-x64
+   ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get workstation.qemu-x64
    ```
 
 1. Start the emulator:
 
     ```shell
-    ./third_party/fuchsia-sdk/tools/x64/ffx emu start terminal.qemu-x64
+    ./third_party/fuchsia-sdk/tools/x64/ffx emu start workstation.qemu-x64
     ```
 
 1. Start the package server:
@@ -192,7 +192,7 @@ access is only via serial console or SSH.
    ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get terminal.qemu-arm64
    ```
 
-1. Start the emulator headless. Use the QEMU engine for *much* better performance. Use a longer timeout since arm64 on x64 emulation is slower:
+1. Start the emulator headless. Use the QEMU engine and smaller terminal.qemu-arm64 for *much* better performance. Use a longer timeout since arm64 on x64 emulation is slower:
 
     ```shell
     ./third_party/fuchsia-sdk/tools/x64/ffx emu start --engine qemu --headless --startup-timeout 360 terminal.qemu-arm64

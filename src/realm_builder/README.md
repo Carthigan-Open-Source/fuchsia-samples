@@ -16,16 +16,17 @@ by another component using the Realm Builder testing library.
 
 ## Before you begin
 
-1.  Start a FEMU instance:
+1.  Start an emulator instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/femu.sh -N
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get workstation.qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx emu start workstation.qemu-x64
     ```
 
 1.  Start a local package repository instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image workstation.qemu-x64-release
     ```
 
 ## Build the sample

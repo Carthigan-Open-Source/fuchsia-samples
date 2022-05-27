@@ -9,10 +9,11 @@ ball using Scenic.
 
 ## Before you begin
 
-1.  Start a FEMU instance:
+1.  Start an emulator instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/femu.sh --image workstation.qemu-x64-release -N
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get workstation.qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx emu start workstation.qemu-x64
     ```
 
 1.  Start a local package repository instance:

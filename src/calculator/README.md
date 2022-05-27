@@ -22,16 +22,17 @@ between the components.
 
 ## Before you begin
 
-1.  Start a FEMU instance:
+1.  Start an emulator instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/femu.sh -N
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get workstation.qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx emu start workstation.qemu-x64
     ```
 
 1.  Start a local package repository instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image workstation.qemu-x64-release
     ```
 
 ## Build the sample
@@ -42,10 +43,11 @@ between the components.
     $ ./scripts/build.sh
     ```
 
-1.  Publish the FAR package to your local package repository:
+1.  Publish the FAR packages to your local package repository:
 
     ```
     $ ./third_party/fuchsia-sdk/tools/x64/fpublish out/x64/calculator-example.far
+    $ ./third_party/fuchsia-sdk/tools/x64/fpublish out/x64/engine_unittest.far
     ```
 
 ## Run the sample
@@ -57,10 +59,10 @@ between the components.
     $ ./third_party/fuchsia-sdk/tools/x64/ffx component run fuchsia-pkg://fuchsia.com/calculator-example#meta/calculator_realm.cm
     ```
 
-1.  View the result messages in the system log using `ffx target log`:
+1.  View the result messages in the system log using `ffx log`:
 
     ```
-    $ ./third_party/fuchsia-sdk/tools/x64/ffx target log watch
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx log --filter calculator
     [calculator_realm/client] INFO: Request: 2 + 2
     [calculator_realm/client] INFO: Result: 4
     ```

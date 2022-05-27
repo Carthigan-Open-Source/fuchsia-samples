@@ -23,16 +23,17 @@ protocol between the components.
 
 ## Before you begin
 
-1.  Start a FEMU instance:
+1.  Start an emulator instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/bin/femu.sh -N
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get workstation.qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx emu start workstation.qemu-x64
     ```
 
 1.  Start a local package repository instance:
 
     ```
-    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image qemu-x64
+    $ ./third_party/fuchsia-sdk/tools/x64/fserve --image workstation.qemu-x64-release
     ```
 
 ## Build the sample
@@ -43,10 +44,11 @@ protocol between the components.
     $ ./scripts/build.sh
     ```
 
-1.  Publish the FAR package to your local package repository:
+1.  Publish the FAR packages to your local package repository:
 
     ```
     $ ./third_party/fuchsia-sdk/tools/x64/fpublish out/x64/rot13-example.far
+    $ ./third_party/fuchsia-sdk/tools/x64/fpublish out/x64/rot13_unittests.far
     ```
 
 ## Run the sample
@@ -58,10 +60,10 @@ protocol between the components.
     $ ./third_party/fuchsia-sdk/tools/x64/ffx component run fuchsia-pkg://fuchsia.com/rot13-example#meta/rot13_realm.cm
     ```
 
-1.  View the result messages in the system log using `ffx target log`:
+1.  View the result messages in the system log using `ffx log`:
 
     ```
-    $ ./third_party/fuchsia-sdk/tools/x64/ffx target log watch
+    $ ./third_party/fuchsia-sdk/tools/x64/ffx log --filter rot13
     [rot13_realm/rot13_client] INFO: ***** Message: hello fuchsia has checksum of 1303
     [rot13_realm/rot13_client] INFO: Rotated message is uryyb shpufvn
     [rot13_realm/rot13_client] INFO: unrotated message = hello fuchsia
