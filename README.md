@@ -135,20 +135,20 @@ run on x64 hosts. Native Vulkan support on the host is required for graphics sup
     ./buildtools/linux64/gn gen out/x64 --args='target_os="fuchsia" target_cpu="x64"'
     ```
 
-1. List the available product bundles, and download the **workstation.qemu-x64** bundle:
+1. List the available product bundles, and download the **workstation_eng.qemu-x64** bundle:
 
    ```shell
    ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle list
    ```
 
    ```shell
-   ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get workstation.qemu-x64
+   ./third_party/fuchsia-sdk/tools/x64/ffx product-bundle get workstation_eng.qemu-x64
    ```
 
 1. Start the emulator:
 
     ```shell
-    ./third_party/fuchsia-sdk/tools/x64/ffx emu start workstation.qemu-x64
+    ./third_party/fuchsia-sdk/tools/x64/ffx emu start workstation_eng.qemu-x64
     ```
 
 1. Start the package server:
