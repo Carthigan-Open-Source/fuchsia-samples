@@ -8,15 +8,15 @@
 #ifndef EXAMPLES_CALCULATOR_ENGINE_ENGINE_DRIVER_H_
 #define EXAMPLES_CALCULATOR_ENGINE_ENGINE_DRIVER_H_
 
-#include <fuchsia/examples/calculator/cpp/fidl.h>
 #include <lib/fidl/cpp/binding_set.h>
 #include <lib/sys/cpp/component_context.h>
+#include <samples/examples/calculator/cpp/fidl.h>
 
 #include "engine.h"
 
 namespace calculator_engine {
 
-namespace calculator = fuchsia::examples::calculator;
+namespace calculator = samples::examples::calculator;
 
 /// An implementation of the fidl.examples.calculator.Calculator service. This
 /// service routes incoming FIDL requests to the calculation functions declared

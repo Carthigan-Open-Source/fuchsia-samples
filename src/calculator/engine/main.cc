@@ -4,13 +4,13 @@
 
 /// A driver for the math engine. This file is the entry point of execution.
 
-#include <fuchsia/examples/calculator/cpp/fidl.h>
 #include <lib/async-loop/cpp/loop.h>
 #include <lib/async-loop/default.h>
+#include <samples/examples/calculator/cpp/fidl.h>
 
 #include "engine_driver.h"
 
-namespace calculator = fuchsia::examples::calculator;
+namespace calculator = samples::examples::calculator;
 
 int main() {
   async::Loop loop(&kAsyncLoopConfigAttachToCurrentThread);

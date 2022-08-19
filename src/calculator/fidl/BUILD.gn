@@ -11,11 +11,11 @@ import("//third_party/fuchsia-sdk/build/fidl_library.gni")
 # name can be elided in most usages.
 group("fidl") {
   public_deps = [
-    ":fuchsia.examples.calculator",
+    ":samples.examples.calculator",
   ]
 }
 
-fidl_library("fuchsia.examples.calculator") {
+fidl_library("samples.examples.calculator") {
   sources = [
     "calculator.fidl",
   ]

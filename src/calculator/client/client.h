@@ -5,9 +5,9 @@
 #ifndef EXAMPLES_CALCULATOR_CLI_CLIENT_H_
 #define EXAMPLES_CALCULATOR_CLI_CLIENT_H_
 
-#include <fuchsia/examples/calculator/cpp/fidl.h>
 #include <fuchsia/sys/cpp/fidl.h>
 #include <lib/sys/cpp/component_context.h>
+#include <samples/examples/calculator/cpp/fidl.h>
 
 namespace calculator_cli {
 
@@ -18,7 +18,7 @@ class CalculatorClient {
   CalculatorClient();
   CalculatorClient(std::unique_ptr<sys::ComponentContext> context);
 
-  fuchsia::examples::calculator::CalculatorPtr &calculator() { return calculator_; }
+  samples::examples::calculator::CalculatorPtr &calculator() { return calculator_; }
 
   void Start();
 
@@ -28,7 +28,7 @@ class CalculatorClient {
 
   std::unique_ptr<sys::ComponentContext> context_;
   fuchsia::sys::ComponentControllerPtr controller_;
-  fuchsia::examples::calculator::CalculatorPtr calculator_;
+  samples::examples::calculator::CalculatorPtr calculator_;
 };
 }  // namespace calculator_cli
 

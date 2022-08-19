@@ -21,13 +21,13 @@ Rot13ServerApp::~Rot13ServerApp() {}
 
 void Rot13ServerApp::Encrypt(
     std::string value,
-    fuchsia::examples::rot13::Rot13::EncryptCallback callback) {
+    samples::examples::rot13::Rot13::EncryptCallback callback) {
   std::string encrypted = DoRot13(value.c_str());
   callback(encrypted);
 }
 void Rot13ServerApp::Checksum(
     std::string  value,
-    fuchsia::examples::rot13::Rot13::ChecksumCallback callback) {
+    samples::examples::rot13::Rot13::ChecksumCallback callback) {
   uint32_t cksum = DoChecksum(value.c_str());
   callback(cksum);
 }

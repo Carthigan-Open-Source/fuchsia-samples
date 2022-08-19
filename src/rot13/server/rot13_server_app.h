@@ -5,13 +5,13 @@
 #ifndef EXAMPLES_ROT13_SERVER_ROT13_SERVER_APP_H_
 #define EXAMPLES_ROT13_SERVER_ROT13_SERVER_APP_H_
 
-#include <fuchsia/examples/rot13/cpp/fidl.h>
 #include <lib/fidl/cpp/binding_set.h>
 #include <lib/sys/cpp/component_context.h>
+#include <samples/examples/rot13/cpp/fidl.h>
 
 namespace rot13
 {
-class Rot13ServerApp : public fuchsia::examples::rot13::Rot13
+class Rot13ServerApp : public samples::examples::rot13::Rot13
 {
 public:
   explicit Rot13ServerApp();

@@ -10,7 +10,7 @@
 
 namespace calculator_engine {
 
-namespace calculator = ::fuchsia::examples::calculator;
+namespace calculator = ::samples::examples::calculator;
 
 Engine::Engine() : Engine(sys::ComponentContext::CreateAndServeOutgoingDirectory()) {}
 

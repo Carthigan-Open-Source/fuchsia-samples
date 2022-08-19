@@ -6,6 +6,6 @@ assert(is_fuchsia)
 
 import("//third_party/fuchsia-sdk/build/fidl_library.gni")
 
-fidl_library("fuchsia.sdk.examples.fidl") {
+fidl_library("samples.sdk.examples.fidl") {
   sources = [ "greeter.fidl" ]
 }

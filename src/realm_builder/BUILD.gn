@@ -19,7 +19,7 @@ group("tests") {
 executable("greeter_exe") {
   sources = [ "greeter.cc" ]
   deps = [
-    "//src/realm_builder/fidl:fuchsia.sdk.examples.fidl",
+    "//src/realm_builder/fidl:samples.sdk.examples.fidl",
     "//third_party/fuchsia-sdk/pkg/async-loop-cpp",
     "//third_party/fuchsia-sdk/pkg/async-loop-default",
     "//third_party/fuchsia-sdk/pkg/fidl_cpp",
@@ -52,7 +52,7 @@ executable("greeter_test_exe") {
   testonly = true
   sources = [ "test/realm_builder_test.cc" ]
   deps = [
-    "//src/realm_builder/fidl:fuchsia.sdk.examples.fidl",
+    "//src/realm_builder/fidl:samples.sdk.examples.fidl",
     "//third_party/fuchsia-sdk/fidl/fuchsia.logger",
     "//third_party/fuchsia-sdk/pkg/async",
     "//third_party/fuchsia-sdk/pkg/async-default",

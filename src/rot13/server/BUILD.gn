@@ -30,7 +30,7 @@ source_set("server_lib") {
   ]
 
   public_deps = [
-    "//src/rot13/fidl:fuchsia.examples.rot13",
+    "//src/rot13/fidl:samples.examples.rot13",
     "//third_party/fuchsia-sdk/pkg/sys_cpp",
   ]
   deps = [

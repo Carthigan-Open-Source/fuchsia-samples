@@ -4,7 +4,7 @@
 
 import("//third_party/fuchsia-sdk/build/fidl_library.gni")
 
-fidl_library("fuchsia.examples.rot13") {
+fidl_library("samples.examples.rot13") {
   sources = [
     "rot13.fidl",
   ]

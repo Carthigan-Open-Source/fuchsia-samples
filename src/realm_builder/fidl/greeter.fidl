@@ -1,4 +1,4 @@
-library fuchsia.sdk.examples.fidl;
+library samples.sdk.examples.fidl;
 
 type Greeting = struct {
     text string;

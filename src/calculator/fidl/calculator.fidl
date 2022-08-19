@@ -7,7 +7,7 @@
 ///
 /// This library only operates on and returns 64-bit floating point numbers. All operations
 /// are performed in floating point and may lose precision.
-library fuchsia.examples.calculator;
+library samples.examples.calculator;
 
 /// An operation that generates a result for a single input value.
 type UnaryOp = strict enum {

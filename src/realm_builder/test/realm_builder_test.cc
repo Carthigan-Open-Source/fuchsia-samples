@@ -3,7 +3,6 @@
 // found in the LICENSE file.
 
 #include <fuchsia/logger/cpp/fidl.h>
-#include <fuchsia/sdk/examples/fidl/cpp/fidl.h>
 #include <lib/async-loop/cpp/loop.h>
 #include <lib/async-loop/default.h>
 #include <lib/async/default.h>
@@ -12,6 +11,7 @@
 #include <lib/fidl/cpp/string.h>
 #include <lib/fit/function.h>
 #include <lib/sys/component/cpp/testing/realm_builder.h>
+#include <samples/sdk/examples/fidl/cpp/fidl.h>
 #include <zircon/status.h>
 
 #include <memory>
@@ -66,7 +66,7 @@ TEST_F(RealmBuilderTest, RoutesFromComponent) {
   // the Greeting Service component to this component.
   realm_builder.AddRoute(
       component_testing::Route{.capabilities = {component_testing::Protocol{
-                                   fuchsia::sdk::examples::fidl::GreetingService::Name_}},
+                                   samples::sdk::examples::fidl::GreetingService::Name_}},
                                .source = component_testing::ChildRef{kGreetingService},
                                .targets = {component_testing::ParentRef()}});
 
@@ -76,12 +76,12 @@ TEST_F(RealmBuilderTest, RoutesFromComponent) {
   // Since we routed the fuchsia.sdk.examples.fidl.GreetingService
   // protocol to this component, we should be able to connect to it through
   // the exposed directory of the created Realm.
-  auto greeting_service = realm.ConnectSync<fuchsia::sdk::examples::fidl::GreetingService>();
-  auto greeting = fuchsia::sdk::examples::fidl::Greeting::New();
+  auto greeting_service = realm.ConnectSync<samples::sdk::examples::fidl::GreetingService>();
+  auto greeting = samples::sdk::examples::fidl::Greeting::New();
 
   static constexpr char kGreeting[] = "Hello World!";
   greeting->text = kGreeting;
-  fuchsia::sdk::examples::fidl::GreetingPtr reply = nullptr;
+  samples::sdk::examples::fidl::GreetingPtr reply = nullptr;
   ASSERT_EQ(greeting_service->Greet(std::move(greeting), &reply), ZX_OK);
   ASSERT_NE(reply, nullptr);
   EXPECT_EQ(reply->text, kGreeting);
@@ -102,18 +102,18 @@ TEST_F(RealmBuilderTest, RoutesFromLegacyComponent) {
       .targets = {component_testing::ChildRef{kGreetingService}}});
   realm_builder.AddRoute(
       component_testing::Route{.capabilities = {component_testing::Protocol{
-                                   fuchsia::sdk::examples::fidl::GreetingService::Name_}},
+                                   samples::sdk::examples::fidl::GreetingService::Name_}},
                                .source = component_testing::ChildRef{kGreetingService},
                                .targets = {component_testing::ParentRef()}});
 
   auto realm = realm_builder.Build(dispatcher());
 
-  auto greeting_service = realm.ConnectSync<fuchsia::sdk::examples::fidl::GreetingService>();
-  auto greeting = fuchsia::sdk::examples::fidl::Greeting::New();
+  auto greeting_service = realm.ConnectSync<samples::sdk::examples::fidl::GreetingService>();
+  auto greeting = samples::sdk::examples::fidl::Greeting::New();
 
   static constexpr char kGreeting[] = "Hello World!";
   greeting->text = kGreeting;
-  fuchsia::sdk::examples::fidl::GreetingPtr reply = nullptr;
+  samples::sdk::examples::fidl::GreetingPtr reply = nullptr;
   ASSERT_EQ(greeting_service->Greet(std::move(greeting), &reply), ZX_OK);
   ASSERT_NE(reply, nullptr);
   EXPECT_EQ(reply->text, kGreeting);
@@ -123,12 +123,12 @@ TEST_F(RealmBuilderTest, RoutesFromLegacyComponent) {
 // When component_manager issues a Start request for this component, the
 // `Start` method will be called.
 class MockGreetingServiceServer : public component_testing::LocalComponent,
-                                  public fuchsia::sdk::examples::fidl::GreetingService {
+                                  public samples::sdk::examples::fidl::GreetingService {
  public:
   MockGreetingServiceServer(async_dispatcher_t* dispatcher)
       : dispatcher_(dispatcher), called_(false) {}
 
-  void Greet(std::unique_ptr<fuchsia::sdk::examples::fidl::Greeting> value,
+  void Greet(std::unique_ptr<samples::sdk::examples::fidl::Greeting> value,
              GreetCallback callback) override {
     called_ = true;
     callback(std::move(value));
@@ -144,7 +144,7 @@ class MockGreetingServiceServer : public component_testing::LocalComponent,
 
  private:
   async_dispatcher_t* dispatcher_;
-  fidl::BindingSet<fuchsia::sdk::examples::fidl::GreetingService> bindings_;
+  fidl::BindingSet<samples::sdk::examples::fidl::GreetingService> bindings_;
   bool called_;
   std::unique_ptr<component_testing::LocalComponentHandles> mock_handles_;
 };
@@ -159,18 +159,18 @@ TEST_F(RealmBuilderTest, RoutesFromMockComponent) {
   realm_builder.AddLocalChild(kGreetingService, &mock_server);
   realm_builder.AddRoute(
       component_testing::Route{.capabilities = {component_testing::Protocol{
-                                   fuchsia::sdk::examples::fidl::GreetingService::Name_}},
+                                   samples::sdk::examples::fidl::GreetingService::Name_}},
                                .source = component_testing::ChildRef{kGreetingService},
                                .targets = {component_testing::ParentRef()}});
 
   auto realm = realm_builder.Build(dispatcher());
 
-  fuchsia::sdk::examples::fidl::GreetingServicePtr greeting_service;
+  samples::sdk::examples::fidl::GreetingServicePtr greeting_service;
   ASSERT_EQ(realm.Connect(greeting_service.NewRequest()), ZX_OK);
-  auto greeting = fuchsia::sdk::examples::fidl::Greeting::New();
+  auto greeting = samples::sdk::examples::fidl::Greeting::New();
   greeting->text = "hello";
   greeting_service->Greet(std::move(greeting),
-                          [&](fuchsia::sdk::examples::fidl::GreetingPtr response) {
+                          [&](samples::sdk::examples::fidl::GreetingPtr response) {
                             // Use EXPECT here so the loop can still quit if the test fails
                             EXPECT_EQ(response->text, "hello");
                             QuitLoop();

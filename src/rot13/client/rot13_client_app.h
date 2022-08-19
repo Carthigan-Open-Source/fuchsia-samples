@@ -5,9 +5,9 @@
 #ifndef FUCHSIA_ROT13_CLIENT_APP_H
 #define FUCHSIA_ROT13_CLIENT_APP_H
 
-#include <fuchsia/examples/rot13/cpp/fidl.h>
 #include <fuchsia/sys/cpp/fidl.h>
 #include <lib/sys/cpp/component_context.h>
+#include <samples/examples/rot13/cpp/fidl.h>
 
 namespace rot13 {
 class Rot13ClientApp {
@@ -15,7 +15,7 @@ class Rot13ClientApp {
   Rot13ClientApp();
   Rot13ClientApp(std::unique_ptr<sys::ComponentContext> context);
   ~Rot13ClientApp();
-  fuchsia::examples::rot13::Rot13Ptr &rot13() { return rot13_; }
+  samples::examples::rot13::Rot13Ptr &rot13() { return rot13_; }
 
   void Start();
 
@@ -25,7 +25,7 @@ class Rot13ClientApp {
 
   std::unique_ptr<sys::ComponentContext> context_;
   fuchsia::sys::ComponentControllerPtr controller_;
-  fuchsia::examples::rot13::Rot13Ptr rot13_;
+  samples::examples::rot13::Rot13Ptr rot13_;
 };
 
 }  // namespace rot13

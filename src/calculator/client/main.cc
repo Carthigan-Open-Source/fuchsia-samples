@@ -4,16 +4,16 @@
 //
 /// A tool that connects to a calculator engine over FIDL to perform
 /// arithmetic operations.
-#include <fuchsia/examples/calculator/cpp/fidl.h>
 #include <lib/async-loop/cpp/loop.h>
 #include <lib/async-loop/default.h>
+#include <samples/examples/calculator/cpp/fidl.h>
 
 #include <iostream>
 #include <string>
 
 #include "client.h"
 
-namespace calculator = fuchsia::examples::calculator;
+namespace calculator = samples::examples::calculator;
 
 namespace calculator_cli {
 
@@ -59,7 +59,7 @@ int main(int argc, char **argv) {
     calculator::BinaryOp::ADDITION,
   };
   std::cout << "Request: " << args << std::endl;
-  
+
   app.calculator()->DoBinaryOp(args.op, args.a, args.b, [&loop](calculator::Result value) {
     if (value.is_error()) {
       std::cerr << "Error: " << value.error().message << std::endl;

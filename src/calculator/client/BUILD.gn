@@ -13,7 +13,7 @@ source_set("client_lib") {
   ]
 
   deps = [
-    "//src/calculator/fidl:fuchsia.examples.calculator",
+    "//src/calculator/fidl:samples.examples.calculator",
     "//third_party/fuchsia-sdk/pkg/async-loop-cpp",
   ]
 
@@ -30,7 +30,7 @@ executable("client_bin") {
 
   deps = [
     ":client_lib",
-    "//src/calculator/fidl:fuchsia.examples.calculator",
+    "//src/calculator/fidl:samples.examples.calculator",
     "//third_party/fuchsia-sdk/pkg/async-loop-cpp",
     "//third_party/fuchsia-sdk/pkg/async-loop-default",
   ]
