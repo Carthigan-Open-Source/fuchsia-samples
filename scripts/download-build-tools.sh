@@ -127,15 +127,15 @@ function download_cipd {
 }
 
 # Download prebuilt binaries with specific versions known to work with the SDK.
-# These values can be found in $FUCHSIA_ROOT/integration/prebuilts but should
+# These values can be found in $FUCHSIA_ROOT/integration/jiri.lock but should
 # not need to be updated regularly since these tools do not change very often.
-download_cipd "clang"   "fuchsia/third_party/clang"  "git_revision:b25fc4123c77097c05ea221e023fa5c6a16e0f41" "${ARCH}"
-download_cipd "gn"      "gn/gn"                      "git_revision:239533d2d91a04b3317ca9101cf7189f4e651e4d" "${ARCH}"
-download_cipd "ninja"   "infra/ninja"                "version:1.9.0"                                         "${ARCH}"
+download_cipd "clang"   "fuchsia/third_party/clang"  "git_revision:60d276923902051192eba692e5312e605c9d9f65" "${ARCH}"
+download_cipd "gn"      "gn/gn"                      "git_revision:0bcd37bd2b83f1a9ee17088037ebdfe6eab6d31a" "${ARCH}"
+download_cipd "ninja"   "fuchsia/third_party/ninja"  "git_revision:d4017a2b1ea642f12dabe05ec99b2a16c93e99aa" "${ARCH}"
 # Download python version of gsutil, not referenced by $FUCHSIA_ROOT/integration/prebuilts, with generic architecture
 download_cipd "gsutil"  "infra/3pp/tools/gsutil"     "version:2@4.62"                                        ""
 # buildidtool is used to extract build id symbols from binaries.
-download_cipd "buildidtool"  "fuchsia/tools/buildidtool"  "git_revision:5c546d2e55ae0a2afe565333c6118a48780f8017" "${ARCH}"
+download_cipd "buildidtool"  "fuchsia/tools/buildidtool"  "git_revision:4f7f770d6f5a09cd4611ca7679ec33fe4a25c72c" "${ARCH}"
 
 # Download the SDK using the current sdk.version file
 "${SCRIPT_SRC_DIR}/update-fuchsia-sdk.sh" "current"
