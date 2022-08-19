@@ -120,7 +120,7 @@ function download_cipd {
     echo -e "Extracting ${CIPD_NAME} archive to ${CIPD_DIR} ...\c"
     rm -rf "${CIPD_TMP}"
     unzip -q "${CIPD_FILE}" -d "${CIPD_TMP}"
-    ln -sf "${CIPD_NAME}-${ARCH}-${CIPD_VERSION}" "${DOWNLOADS_DIR}/${CIPD_NAME}-${ARCH}"
+    ln -sfn "${CIPD_NAME}-${ARCH}-${CIPD_VERSION}" "${DOWNLOADS_DIR}/${CIPD_NAME}-${ARCH}"
     mv "${CIPD_TMP}" "${CIPD_DIR}"
     echo "complete."
   fi
@@ -142,12 +142,12 @@ download_cipd "buildidtool"  "fuchsia/tools/buildidtool"  "git_revision:5c546d2e
 
 # Always refresh the symlinks because this script may have been updated
 echo -e "Rebuilding symlinks in ${DEPOT_TOOLS_DIR} ...\c"
-ln -sf "../downloads/clang-${ARCH}" "${DEPOT_TOOLS_DIR}/clang-${ARCH}"
-ln -sf "../downloads/clang-${ARCH}/bin/clang-format" "${DEPOT_TOOLS_DIR}/clang-format"
-ln -sf "../downloads/gn-${ARCH}/gn" "${DEPOT_TOOLS_DIR}/gn"
-ln -sf "../downloads/ninja-${ARCH}/ninja" "${DEPOT_TOOLS_DIR}/ninja"
-ln -sf "../downloads/buildidtool-${ARCH}/buildidtool" "${DEPOT_TOOLS_DIR}/buildidtool"
-ln -sf "../downloads/gsutil-${ARCH}/gsutil" "${DEPOT_TOOLS_DIR}/gsutil"
+ln -sfn "../downloads/clang-${ARCH}" "${DEPOT_TOOLS_DIR}/clang-${ARCH}"
+ln -sfn "../downloads/clang-${ARCH}/bin/clang-format" "${DEPOT_TOOLS_DIR}/clang-format"
+ln -sfn "../downloads/gn-${ARCH}/gn" "${DEPOT_TOOLS_DIR}/gn"
+ln -sfn "../downloads/ninja-${ARCH}/ninja" "${DEPOT_TOOLS_DIR}/ninja"
+ln -sfn "../downloads/buildidtool-${ARCH}/buildidtool" "${DEPOT_TOOLS_DIR}/buildidtool"
+ln -sfn "../downloads/gsutil-${ARCH}/gsutil" "${DEPOT_TOOLS_DIR}/gsutil"
 echo "complete."
 
 # Patch downloaded gsutil to use python3 instead of python
@@ -159,6 +159,6 @@ sed -i'.bak' 's~^#!/usr/bin/env python$~#!/usr/bin/env python3~g' "${DOWNLOADS_D
 
 # This must be done after update-fuchsia-sdk.sh so the SDK will use this gsutil binary
 echo "Creating symlink to downloaded gsutil"
-ln -sf "../../../buildtools/downloads/gsutil-${ARCH}/gsutil" "${REPO_ROOT}/third_party/fuchsia-sdk/bin/gsutil"
+ln -sfn "../../../buildtools/downloads/gsutil-${ARCH}/gsutil" "${REPO_ROOT}/third_party/fuchsia-sdk/bin/gsutil"
 
 echo "All build tools downloaded and extracted successfully to ${BUILD_TOOLS_DIR}"
