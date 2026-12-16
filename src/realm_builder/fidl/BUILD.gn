@@ -1,0 +1,11 @@
+# Copyright 2022 The Fuchsia Authors. All rights reserved.
+# Use of this source code is governed by a BSD-style license that can be
+# found in the LICENSE file.
+
+assert(is_fuchsia)
+
+import("//third_party/fuchsia-sdk/build/fidl_library.gni")
+
+fidl_library("samples.sdk.examples.fidl") {
+  sources = [ "greeter.fidl" ]
+}
